@@ -148,9 +148,13 @@ button.btn:disabled{opacity:.5;cursor:default}
 </div>
 
 <script>
+/* Preview: the discussion tab shows only on calimatboard.com/?board until launch. */
+if(/[?&]board/.test(location.search)||/^#talk/.test(location.hash))window.CMB_BOARD={url:"https://ommuzxeuqufpoxrvwmcx.supabase.co",key:"sb_publishable_vHz-KObEC8zFalmMbP4OAQ_RrjL0t07"};
 const WEIGHTS=["106","113","120","126","132","138","144","150","157","165","175","190","215","285"];
 const SECS=[["SS","Southern Section",10],["CS","Central Section",10],["SJ","Sac-Joaquin Section",5],["CC","Central Coast Section",4],["SD","San Diego Section",4],["NC","North Coast Section",2],["NS","Northern Section",2],["LA","Los Angeles City Section",1],["OAK","Oakland Section",1],["SF","San Francisco Section",1]];
 const VIEWS=[["weights","By Weight"],["teams","Teams"],["depth","Depth"],["h2h","Head 2 Head"],["cif","CIF Data"]];
+if(window.CMB_BOARD)VIEWS.push(["talk","Discussion"]);
+function talk(){const m=$("#main"),h=location.hash.slice(1);if(window.CMBBoard)return CMBBoard.open(m,h);m.innerHTML='<div class="empty">Loading discussion...</div>';if(talk.q)return;talk.q=1;const s=document.createElement("script");s.src="board.js?v=1";s.onload=()=>{if(ST.view==="talk")talk()};s.onerror=()=>{talk.q=0;m.innerHTML='<div class="err">The discussion board did not load. Reload the page to try again.</div>'};document.head.append(s)}
 let GEO=null,GEOQ=false,LG={},T26={},H2H=null,SP=null,DU=null,DATA=null, Q={}, ST={ddv:"ALL",dv:"ALL",dsec:"ALL",bm:10,bt:75,view:"weights",w:"106",sec:"ALL",q:"",off:false,teamSec:"ALL",tv:"state",ssec:"ALL",pl:null,da:"",db:"",mode:"state",team:null,teamSort:"q",teamDir:-1,qopen:false,cifW:"ALL",hw:"ALL",hq:"",cifT:"ALL",cifSec:"ALL"};
 const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -174,6 +178,7 @@ function route(){
   ST.team=null;ST.pl=null;
   if(h.startsWith("p-")){ST.view="weights";if(DATA){pidx();if(PX[h.slice(2)])ST.pl=h.slice(2)}}
   else if(h.startsWith("team-")){ST.view="teams";if(DATA){const keys=new Set(teamStats().map(t=>t.key));for(const k of keys)if("team-"+slug(k)===h){ST.team=k;break}}}
+  else if(window.CMB_BOARD&&(/^talk(-|$)/.test(h)||new URLSearchParams(location.search).has("board")))ST.view="talk";
   else if(h==="bracket"){ST.view="teams";ST.tv="bracket"}
   else if(h&&VIEWS.some(v=>v[0]===h))ST.view=h; else if(/^w\d+$/.test(h)&&WEIGHTS.includes(h.slice(1))){ST.view="weights";ST.w=h.slice(1)}
 }
@@ -554,6 +559,7 @@ function profileView(){
   ${mates.length?`<section class="sec"><div class="sec-h"><h2>More from ${esc(g.s)}</h2><span class="meta">${mates.length} ranked</span></div><div class="tw"><table style="min-width:0"><thead><tr><th class="n">Wt</th><th class="n">State</th><th>Wrestler</th><th class="n">Gr</th></tr></thead><tbody>${mates.sort((a,b)=>a[0]-b[0]).map(([w2,x])=>`<tr><td class="n">${w2}</td><td class="n">${rk(x)}</td><td class="nm">${wn(x)}</td><td class="n">${esc(x.g)}</td></tr>`).join("")}</tbody></table></div></section>`:""}`;
 }
 function render(){
+  if(ST.view==="talk"&&!ST.pl)return talk();
   if(!DATA)return;
   const keepId=document.activeElement&&(document.activeElement.id==="q"||document.activeElement.id==="hq")?document.activeElement.id:null,keepQ=!!keepId;
   $("#main").innerHTML=ST.pl?profileView():ST.view==="weights"?weightsView():ST.view==="teams"?(ST.team?teamView(ST.team):teamsView()):ST.view==="depth"?depthView():ST.view==="h2h"?h2hView():cifView();
