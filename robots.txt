@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calimatboard.com/sitemap.xml

@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cali Mat Board | California High School Wrestling Rankings</title>
+<meta name="description" content="California high school boys wrestling rankings by weight, section qualifiers, team and dual rankings, state projection and head-to-head results.">
+<link rel="canonical" href="https://calimatboard.com/">
+<meta property="og:title" content="Cali Mat Board">
+<meta property="og:description" content="California high school boys wrestling rankings by weight, section qualifiers, team and dual rankings, state projection and head-to-head results.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://calimatboard.com/">
+<meta property="og:image" content="https://calimatboard.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=2">
+<style>:root{color-scheme:light;box-sizing:border-box}body{margin:0;padding:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="manifest" href="manifest.json?v=2"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><meta name="theme-color" content="#14213a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat Board"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky scoreboard header, view tabs, then dense ruled tables grouped by section like a bracket sheet. */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#14213a; --muted:#5b6780; --line:#d5dbe6; --accent:#1f4aa8; --accent-ink:#ffffff;
+  --placer:#fff6b3; --placer-edge:#d9b800; --qual:#e6d8f7; --qual-edge:#8a5fc4;
+  --in-bg:#d6f0dc; --in-ink:#14532d; --last-bg:#fdecb0; --last-ink:#6b4b00; --first-bg:#fad2bd; --first-ink:#7a2e0c; --out-ink:#7b869b;
+  --head:#14213a; --head-ink:#ffffff; --band:#e6ebf4;
+  --font-d:'Barlow Condensed','Arial Narrow',sans-serif; --font-b:'Barlow',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1524; --surface:#162036; --ink:#e8edf7; --muted:#9aa7c0; --line:#2a3752; --accent:#7fa6f2; --accent-ink:#0e1524;
+  --placer:#4d4511; --placer-edge:#f0d84a; --qual:#40295f; --qual-edge:#b894ee;
+  --in-bg:#1c4a2c; --in-ink:#b9efc9; --last-bg:#5a4708; --last-ink:#ffe9a3; --first-bg:#5e2c14; --first-ink:#ffd2bb; --out-ink:#7e8aa3;
+  --head:#0a1020; --head-ink:#e8edf7; --band:#1b2742; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1524; --surface:#162036; --ink:#e8edf7; --muted:#9aa7c0; --line:#2a3752; --accent:#7fa6f2; --accent-ink:#0e1524;
+  --placer:#4d4511; --placer-edge:#f0d84a; --qual:#40295f; --qual-edge:#b894ee;
+  --in-bg:#1c4a2c; --in-ink:#b9efc9; --last-bg:#5a4708; --last-ink:#ffe9a3; --first-bg:#5e2c14; --first-ink:#ffd2bb; --out-ink:#7e8aa3;
+  --head:#0a1020; --head-ink:#e8edf7; --band:#1b2742; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:14px;line-height:1.4;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head)}
+.wrap{max-width:1180px;margin:0 auto;padding-block:0 48px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head);color:var(--head-ink);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px))) calc(-1*max(16px,env(safe-area-inset-right,0px)));padding:12px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.top-in{max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}.lo{flex:none;display:block;line-height:0;border-radius:50%}.lo img{width:76px;height:76px;display:block}.bt{flex:1 1 200px;min-width:0}.bt .sub{display:block;margin-top:2px}
+h1{font-family:var(--font-d);font-weight:700;font-size:28px;letter-spacing:.02em;text-transform:uppercase;margin:0;text-wrap:balance}
+.sub{color:#aebbd6;font-size:12px}
+.theme{margin-left:auto;background:transparent;border:1px solid #475572;color:var(--head-ink);border-radius:6px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+nav.views{display:flex;gap:2px;margin-top:10px;overflow-x:auto}
+nav.views button{font-family:var(--font-d);font-size:17px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:transparent;color:#aebbd6;border:0;border-bottom:3px solid transparent;padding:8px 14px 6px;cursor:pointer;white-space:nowrap}
+nav.views button[aria-selected="true"]{color:#fff;border-bottom-color:#f2c230}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:16px 0 10px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-family:var(--font-d);font-size:18px;font-weight:600;min-width:46px;padding:3px 10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.chip{font-size:12px;font-weight:600;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search],select,input[type=number]{font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 9px}
+input[type=search]{min-width:200px}
+label.tg{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);cursor:pointer}
+.key{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;color:var(--muted);margin-bottom:12px;align-items:center}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px;border:1px solid var(--line)}
+.sw.p{background:var(--placer);border-color:var(--placer-edge)} .sw.q{background:var(--qual);border-color:var(--qual-edge)}
+.quota{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:14px}
+.quota summary{cursor:pointer;font-weight:600}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:10px}
+.qgrid label{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.qgrid input{width:54px;text-align:center}
+section.sec{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:14px;overflow:hidden}
+.sec-h{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;background:var(--head);color:var(--head-ink);padding:7px 12px}
+.sec-h h2{font-family:var(--font-d);font-size:20px;margin:0;letter-spacing:.03em;text-transform:uppercase}
+.sec-h .meta{font-size:12px;color:#aebbd6}.sec-h .open{color:#f2c230;font-weight:600;font-size:12px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:left;color:var(--muted);background:var(--band);padding:6px 10px;white-space:nowrap;position:sticky;top:0}
+td{padding:7px 10px;border-top:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.nm{font-weight:600;min-width:170px}
+td.cif,td.off{font-size:12px;color:var(--muted);white-space:pre-line;min-width:190px}
+.gmap{max-width:420px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px}.gmap svg{display:block;width:100%;height:auto}.gc{fill:#f4f1e4;stroke:#c9c3a8;stroke-width:.4}.go{fill:none;stroke:#555;stroke-width:1}.gd{fill:#8a8f98;opacity:.7}.gh{fill:rgba(255,255,255,.7);stroke:none}.gr{fill:none;stroke:var(--accent);stroke-width:2}
+.sbtn{margin-left:8px!important;background:var(--accent)!important;color:var(--accent-ink)!important;border-color:var(--accent)!important;font-weight:700}.sf{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:16px}.sf h3{margin:0 0 4px;font-family:var(--font-d);font-size:22px;text-transform:uppercase}.sf p{margin:0 0 10px;font-size:13px;color:var(--muted)}.sf label{display:block;font-size:12px;font-weight:600;margin:8px 0 2px}.sf input,.sf select,.sf textarea{width:100%;box-sizing:border-box;font:inherit;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}.sf .row{display:flex;gap:8px}.sf .row>div{flex:1}.sf .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.sf a.btn{text-decoration:none;display:inline-block;font-weight:600;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);border-radius:6px;padding:6px 12px}.sf .ok{color:var(--accent);font-weight:600;font-size:13px;margin-top:8px}
+td.off{min-width:260px}a.tl{color:var(--accent);text-decoration:none;font-weight:600}a.tl:hover{text-decoration:underline}.th2{font-family:var(--font-d);font-size:30px;text-transform:uppercase;letter-spacing:.02em;margin:6px 0 4px}.sub2{font-size:16px;color:var(--muted)}td.x27{font-size:12px;white-space:pre-line;min-width:170px;font-weight:500}
+img.lg,.lg.ini{width:34px;height:34px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px}img.lg{background:none;padding:0;width:51px;height:34px;object-fit:contain}img.lg.big{width:84px;height:56px}.lg.ini{display:inline-flex;align-items:center;justify-content:center;background:var(--band);color:var(--muted);font-size:11px;font-weight:700;border-radius:50%}.lg.big{width:56px;height:56px;margin-right:12px}.lg.ini.big{font-size:18px}
+
+.mo{position:fixed;inset:0;z-index:50;background:rgba(10,16,32,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.mo[hidden]{display:none!important}
+.mb{background:var(--surface);color:var(--ink);border-radius:10px;width:min(960px,100%);height:min(86vh,760px);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.mh{display:flex;gap:10px;align-items:center;padding:10px 14px;background:var(--head);color:var(--head-ink)}
+.mh b{font-family:var(--font-d);font-size:20px;letter-spacing:.03em;text-transform:uppercase;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mh a,.mh button{font:inherit;font-size:13px;font-weight:600;color:var(--head-ink);background:transparent;border:1px solid #475572;border-radius:6px;padding:5px 10px;text-decoration:none;cursor:pointer}
+.mb iframe{flex:1;border:0;width:100%;background:#fff}
+.mf{padding:8px 14px;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+tr.P td.hl{background:var(--placer)} tr.Q td.hl{background:var(--qual)}
+tr.P td.nm{box-shadow:inset 4px 0 0 var(--placer-edge)} tr.Q td.nm{box-shadow:inset 4px 0 0 var(--qual-edge)}
+tr.cut td{border-bottom:3px solid var(--ink)}
+.st{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.st.in{background:var(--in-bg);color:var(--in-ink)}.st.last{background:var(--last-bg);color:var(--last-ink)}.st.first{background:var(--first-bg);color:var(--first-ink)}.st.out{color:var(--out-ink);border:1px solid var(--line)}
+a.pl{color:inherit;text-decoration:none;border-bottom:1px dotted var(--muted);cursor:pointer}a.pl:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.pf-h{display:flex;gap:16px;align-items:center;padding:14px 12px 6px}.pf-n{font-family:var(--font-d);font-size:28px;margin:0;letter-spacing:.02em;text-transform:uppercase}.pf-s{color:var(--muted);margin-top:2px}
+.pf-g{display:flex;flex-wrap:wrap;gap:10px;padding:8px 12px 12px}.pf-f{flex:1 1 130px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--surface)}.pf-f span{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.pf-f b{font-size:18px}
+.pf-b{padding:6px 12px 10px;background:var(--surface)}.pf-l{margin:6px 0;padding-left:20px}.pf-l li{padding:2px 0}
+.cm{display:block;width:max-content;max-width:100%;margin-top:2px;font-size:11px;font-weight:600;line-height:1.5;background:rgba(124,92,200,.16);border-radius:4px;padding:0 6px}.cm:before{content:"Commit: ";font-weight:400;opacity:.8}
+.who{display:block;font-weight:400;font-size:11px;color:var(--muted)}.bu{color:var(--muted);font-style:italic;font-weight:600}sup.bu{font-size:9px;margin-left:4px;border:1px solid var(--line);border-radius:3px;padding:0 3px}tr.bk td{opacity:.78}
+.empty{padding:12px;color:var(--muted);font-style:italic}
+.note{color:var(--muted);font-size:12px;margin:0 0 12px}
+th.s{cursor:pointer} th.s[aria-sort]::after{content:" \25BC";font-size:9px} th.s[aria-sort="ascending"]::after{content:" \25B2"}
+.heat td.c{text-align:center;font-variant-numeric:tabular-nums;font-weight:600}
+.heat td.short{background:var(--first-bg);color:var(--first-ink)} .heat td.tight{background:var(--last-bg);color:var(--last-ink)} .heat td.deep{background:var(--in-bg);color:var(--in-ink)}
+.more{margin-top:10px}
+button.btn{font:inherit;font-weight:600;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+.bk{display:flex;gap:12px;overflow-x:auto;padding:12px}
+.bcol{display:flex;flex-direction:column;min-width:210px;flex:1 0 210px}
+.bcol h4{font-family:var(--font-d);font-size:15px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.bcards{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:10px}
+.mc{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;font-size:13px}
+.mc.sp{visibility:hidden;min-height:96px}
+.mc .ml{display:flex;justify-content:space-between;gap:6px;font-size:11px;color:var(--muted);background:var(--band);padding:3px 8px}
+.mc.ss .ml{background:var(--last-bg);color:var(--last-ink)}
+.tm{display:flex;align-items:center;gap:6px;width:100%;min-height:36px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;padding:6px 8px}
+button.tm{cursor:pointer}button.tm:disabled{cursor:default;opacity:1}
+.tm .sd{width:22px;color:var(--muted);font-variant-numeric:tabular-nums}.tm .tn{flex:1}.tm .sc{font-size:11px;color:var(--muted)}
+.tm.win{font-weight:700;background:var(--in-bg);color:var(--in-ink)}.tm.lose{color:var(--out-ink)}.tm.lose .tn{text-decoration:line-through}
+.tm.tbd{color:var(--muted);font-style:italic}
+.mc .pj{font-size:11px;color:var(--muted);border-top:1px dashed var(--line);padding:3px 8px}
+.adv{font-size:12px;color:var(--muted);padding:8px;border-left:3px solid var(--accent)}
+button.btn:disabled{opacity:.5;cursor:default}
+.err{padding:20px;color:var(--first-ink);background:var(--first-bg);border-radius:8px}
+@media (max-width:520px){h1{font-size:23px}.lo img{width:64px;height:64px}.bt{flex-basis:calc(100% - 78px)}.brand{gap:8px 14px}input[type=search]{min-width:0;flex:1 1 100%}}
+@media (prefers-reduced-motion:no-preference){.pill,.chip{transition:background .12s}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header class="top"><div class="top-in">
+  <div class="brand"><a class="lo" href="./" aria-label="Cali Mat Board home"><img src="logo.png?v=1" width="76" height="76" alt=""></a><div class="bt"><h1>Cali Mat Board</h1><span class="sub">California boys HS wrestling &middot; Week 6 of season &middot; 14 weights, 10 sections</span></div>
+  <button class="theme" id="theme" type="button">Theme</button><button class="theme sbtn" id="sbtn" type="button">Submit a result</button></div>
+  <nav class="views" id="views" role="tablist"></nav>
+</div></header>
+<div class="mo" id="mo" hidden></div>
+<div class="mo" id="sm" hidden></div>
+<main id="main"><div class="empty">Loading rankings...</div></main>
+</div>
+
+<script>
+const WEIGHTS=["106","113","120","126","132","138","144","150","157","165","175","190","215","285"];
+const SECS=[["SS","Southern Section",10],["CS","Central Section",10],["SJ","Sac-Joaquin Section",5],["CC","Central Coast Section",4],["SD","San Diego Section",4],["NC","North Coast Section",2],["NS","Northern Section",2],["LA","Los Angeles City Section",1],["OAK","Oakland Section",1],["SF","San Francisco Section",1]];
+const VIEWS=[["weights","By Weight"],["teams","Teams"],["depth","Depth"],["h2h","Head 2 Head"],["cif","CIF Data"]];
+let GEO=null,GEOQ=false,LG={},T26={},H2H=null,SP=null,DU=null,DATA=null, Q={}, ST={ddv:"ALL",dv:"ALL",dsec:"ALL",bm:10,bt:75,view:"weights",w:"106",sec:"ALL",q:"",off:false,teamSec:"ALL",tv:"state",ssec:"ALL",pl:null,da:"",db:"",mode:"state",team:null,teamSort:"q",teamDir:-1,qopen:false,cifW:"ALL",hw:"ALL",hq:"",cifT:"ALL",cifSec:"ALL"};
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+SECS.forEach(([c,,d])=>{const v=parseInt(lsGet("q_"+c),10);Q[c]=Number.isFinite(v)&&v>=0?v:d});
+const wn=m=>{pidx();const k=PM&&PM.get(m),t=esc(m.n);return (k?`<a class="pl" href="#p-${k}" data-pl="${k}">${t}</a>`:t)+(m.b?`<sup class="bu" title="Backup: holds this spot as a placeholder if he were the starter. Not a ranked qualifier.">BU</sup>`:"")+`${m.cm?`<span class="cm">${esc(m.cm)}</span>`:""}`};const rk=m=>m.b?`<span class="bu">${m.r}*</span>`:m.r;
+const best=g=>g.m.some(m=>m.k==="G")?"G":g.m.some(m=>m.k==="B")?"B":"";
+const status=(r,q)=>q==null?["Spots TBD","out"]:r<=q-1?["In","in"]:r===q?["Last In - Fence","last"]:r<=q+2?["First Out - Fence","first"]:["Out","out"];
+const qf=(c,w)=>Q[c]+(c==="SD"&&DATA[w]&&!DATA[w].some(g=>g.c==="OAK")?Q.OAK:0);
+function bySec(w){const o={};SECS.forEach(([c])=>o[c]=[]);DATA[w].forEach(g=>o[g.c].push(g));return o}
+function matches(g,q){if(!q)return true;q=q.toLowerCase();return g.s.toLowerCase().includes(q)||g.m.some(m=>m.n.toLowerCase().includes(q))}
+function lines(g,f){return g.m.map(m=>f(m)).filter(Boolean)}
+function perWrestler(g,f){const multi=g.m.length>1;return g.m.map(m=>{const t=f(m);return t?(multi?m.n+": ":"")+t:""}).filter(Boolean).join("\n")}
+
+function nav(){
+  $("#views").innerHTML=VIEWS.map(([k,l])=>`<button type="button" role="tab" data-v="${k}" aria-selected="${ST.view===k}">${l}</button>`).join("");
+}
+function route(){
+  const h=location.hash.slice(1);
+  ST.team=null;ST.pl=null;
+  if(h.startsWith("p-")){ST.view="weights";if(DATA){pidx();if(PX[h.slice(2)])ST.pl=h.slice(2)}}
+  else if(h.startsWith("team-")){ST.view="teams";if(DATA){const keys=new Set(teamStats().map(t=>t.key));for(const k of keys)if("team-"+slug(k)===h){ST.team=k;break}}}
+  else if(h==="bracket"){ST.view="teams";ST.tv="bracket"}
+  else if(h&&VIEWS.some(v=>v[0]===h))ST.view=h; else if(/^w\d+$/.test(h)&&WEIGHTS.includes(h.slice(1))){ST.view="weights";ST.w=h.slice(1)}
+}
+function go(v,w){ST.team=null;ST.pl=null;ST.view=v;if(w)ST.w=w;history.replaceState(null,"","#"+(v==="weights"?"w"+ST.w:v));nav();render()}
+
+function keyRow(){return `<div class="key"><span><i class="sw p"></i>Former state placer (top 8)</span><span><i class="sw q"></i>Former state qualifier</span><span><b>BU</b> / <i>n*</i> = backup: shown where he would rank as a starter, but he does not take a ranking number or a qualifying spot.</span><span>Teammates in the same section share one row and one spot. The heavy line marks the last qualifying spot.</span></div>`}
+function quotaBox(){
+  return `<details class="quota" id="qd" ${ST.qopen?"open":""}><summary>Section qualifying spots per weight (${SECS.reduce((a,s)=>a+Q[s[0]],0)} total)</summary><div class="qgrid">${SECS.map(([c,n])=>`<label>${c}<input type="number" min="0" max="20" id="q-${c}" data-q="${c}" value="${Q[c]}" aria-label="${esc(n)} spots"></label>`).join("")}</div><p class="note" style="margin:8px 0 0">Change a number and every status, team total and depth cell updates. Saved in this browser.</p></details>`;
+}
+const SSB_BLUE=[1,4,5,8,9,12],SSB_GOLD=[2,3,6,7,10,11];
+function ssBr(k){return SSB_BLUE.includes(k)?"Blue":SSB_GOLD.includes(k)?"Gold":"Draw"}
+function ssProj(all){
+  const mk=(nm,seeds,cls)=>{const rows=seeds.map((s,i)=>{const g=all[s-1],p=i+1;const q=p<=5;return `<tr class="${p===5?"cut":""}"><td class="n">${p}</td><td class="n">${s}</td><td class="nm hl">${g?g.m.map(wn).join(" / "):"-"}</td><td class="hl">${g?esc(g.s):""}</td><td class="n"><span class="st ${q?"in":"first"}">${q?"Qualifies for State":"First Out"}</span></td></tr>`}).join("");return `<div style="flex:1 1 380px;min-width:300px"><h3 style="margin:12px 0 6px">${nm} Bracket</h3><div class="tw"><table><thead><tr><th class="n">Bracket spot</th><th class="n">SS seed</th><th>Wrestler</th><th>School</th><th class="n">Projection</th></tr></thead><tbody>${rows}</tbody></table></div></div>`};
+  return `<section class="sec"><div class="sec-h"><h2>SS Masters Blue / Gold Projection</h2><span class="meta">Top 5 in each bracket qualify for State</span></div><p class="note">The top 12 seeds in the section are split: Blue gets seeds 1, 4, 5, 8, 9, 12 and Gold gets seeds 2, 3, 6, 7, 10, 11. Seeds 13 and lower are placed by random draw. Teammates can land in different brackets because of their seeds. Projection follows the section ranking.</p><div style="display:flex;gap:16px;flex-wrap:wrap">${mk("Blue",SSB_BLUE)}${mk("Gold",SSB_GOLD)}</div></section>`}
+function divSecs(){return (T26.DIV&&T26.DIV.sections)||[]}
+function divSecChips(){const L=divSecs().filter(s=>s.divs&&s.divs.length);return `<div class="tools"><div class="pills" role="group" aria-label="Section">${["ALL",...L.map(s=>s.sec)].map(c=>`<button type="button" class="chip" data-dsec="${c}" aria-pressed="${ST.dsec===c}">${c==="ALL"?"All sections":c}</button>`).join("")}</div></div>`}
+function divGroups(sc,d,w){const s=new Set(d.teams);return DATA[w].filter(g=>g.c===sc.sec&&s.has(g.t))}
+function divTable(w){
+  const secs=divSecs();
+  if(!secs.length)return `<div class="empty">No divisions have been added yet.</div>`;
+  let h=divSecChips()+`<p class="note">Division view: wrestlers from the teams in each division, in ranking order. To qualify for the section Masters meet a wrestler has to place in the top spots at his division's Divisionals (the spot count is shown on each division). Divisions without teams listed have not been added yet.</p>`;
+  secs.forEach(sc=>sc.divs.forEach(d=>{
+    if(ST.dsec!=="ALL"&&ST.dsec!==sc.sec)return;const q=d.q,all=divGroups(sc,d,w);
+    let rows="";
+    all.forEach((g,i)=>{
+      const k=i+1;if(!matches(g,ST.q))return;
+      const [stl,cls]=status(k,q),b=best(g),names=g.m.map(wn).join(" / "),ranks=g.m.map(m=>m.b?`<span class="bu">(${m.r}*)</span>`:m.r).join(" / "),grade=g.m.map(m=>m.g).join(" / ");
+      const cif=esc(perWrestler(g,m=>m.f.replace(/\n/g," | "))),x27=esc(perWrestler(g,m=>m.x.replace(/\n/g," | ")));
+      rows+=`<tr class="${b==="G"?"P":b==="B"?"Q":""} ${k===q?"cut":""}"><td class="n">${k}</td><td class="n hl">${ranks}</td><td class="nm hl">${names}${b?`<span class="who">${b==="G"?"State placer":"State qualifier"}</span>`:""}</td><td class="hl">${esc(g.s)}</td><td class="n hl">${esc(grade)}</td><td class="n"><span class="st ${cls}">${stl}</span></td><td class="cif hl">${cif}</td><td class="x27">${x27}</td></tr>`;
+    });
+    h+=`<section class="sec"><div class="sec-h"><h2>${esc(sc.sec)} ${esc(d.name)}</h2><span class="meta">${q==null?"Divisional spots not set":q+" Divisional spot"+(q===1?"":"s")} &middot; ${d.teams.length} team${d.teams.length===1?"":"s"} &middot; ${all.length} ranked</span></div>${!d.teams.length?`<div class="empty">Teams for this division have not been added yet.</div>`:rows?`<div class="tw"><table><thead><tr><th class="n">Div</th><th class="n">State</th><th>Wrestler</th><th>School</th><th class="n">Gr</th><th class="n">Status</th><th>CIF data (last season)</th><th>26-27 season data</th></tr></thead><tbody>${rows}</tbody></table></div>`:`<div class="empty">${all.length?"No match in this division.":"No ranked wrestlers."}</div>`}</section>`;
+  }));
+  return h;
+}
+function divisionalsView(){
+  const secs=divSecs();
+  if(!secs.length)return `<div class="empty">No divisions have been added yet.</div>`;
+  const TS={};teamStats().forEach(t=>TS[t.key]=t);
+  const ids=[...new Set(secs.filter(s=>ST.dsec==="ALL"||s.sec===ST.dsec).flatMap(s=>s.divs.map(d=>d.id)))];
+  let h=divSecChips()+`<div class="tools"><div class="pills" role="group" aria-label="Division">${["ALL",...ids].map(c=>`<button type="button" class="chip" data-dv="${c}" aria-pressed="${ST.dv===c}">${c==="ALL"?"All divisions":c}</button>`).join("")}</div></div><p class="note">Divisional qualifiers = a team's wrestlers ranked inside their division's qualifying spots at each weight (a shared teammate row counts once). Teams are ranked by divisional qualifiers, then state top 8, then ranked rows. Click a team to see all of its wrestlers. Divisions without teams listed have not been added yet.</p>`;
+  secs.forEach(sc=>sc.divs.forEach(d=>{
+    if(ST.dsec!=="ALL"&&ST.dsec!==sc.sec)return;if(ST.dv!=="ALL"&&ST.dv!==d.id)return;
+    const L=d.teams.map(key=>{const t=TS[key]||{name:key,q:0};let dq=0,t8=0,rows=0;const wts=[];
+      WEIGHTS.forEach(w=>divGroups(sc,d,w).forEach((g,i)=>{if(g.t!==key)return;rows++;if(i+1<=d.q){dq++;wts.push(w)}t8+=g.m.filter(m=>!m.b&&m.r<=8).length}));
+      return {key,name:t.name,dq,wts,t8,rows,sq:t.q}});
+    L.sort((a,b)=>b.dq-a.dq||b.t8-a.t8||b.rows-a.rows||a.name.localeCompare(b.name));
+    h+=`<section class="sec"><div class="sec-h"><h2>${esc(sc.sec)} ${esc(d.name)}</h2><span class="meta">${d.q==null?"Divisional spots not set":d.q+" Divisional spot"+(d.q===1?"":"s")+" per weight"} &middot; ${L.length} team${L.length===1?"":"s"}</span></div>${L.length?`<div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table><thead><tr><th class="n">#</th><th>Team</th><th class="n">Div. qualifiers</th><th>Weights</th><th class="n">State top 8</th><th class="n">Ranked rows</th><th class="n">Section qualifiers</th></tr></thead><tbody>${L.map((t,i)=>`<tr><td class="n">${i+1}</td><td class="nm">${badge(t.key,t.name)}<a class="tl" href="#team-${slug(t.key)}" data-team="${esc(t.key)}">${esc(t.name)}</a></td><td class="n"><b>${t.dq}</b></td><td>${t.wts.join(", ")||"-"}</td><td class="n">${t.t8}</td><td class="n">${t.rows}</td><td class="n">${t.sq}</td></tr>`).join("")}</tbody></table></div>`:`<div class="empty">Teams for this division have not been added yet.</div>`}</section>`;
+  }));
+  return h;
+}
+function weightsView(){
+  const w=ST.w,S=bySec(w);
+  let h=`<div class="tools"><div class="pills" role="group" aria-label="Weight class">${WEIGHTS.map(x=>`<button type="button" class="pill" data-w="${x}" aria-pressed="${x===w}">${x}</button>`).join("")}</div></div>
+  <div class="tools"><input type="search" id="q" placeholder="Search wrestler or school" value="${esc(ST.q)}" aria-label="Search">
+  <div class="pills" role="group" aria-label="Section">${["ALL",...SECS.map(s=>s[0])].map(c=>`<button type="button" class="chip" data-sec="${c}" aria-pressed="${ST.sec===c}">${c==="ALL"?"All sections":c}</button>`).join("")}</div>
+  <div class="pills" role="group" aria-label="Layout"><button type="button" class="chip" data-mode="div" aria-pressed="${ST.mode==='div'}">By Division</button><button type="button" class="chip" data-mode="sec" aria-pressed="${ST.mode==='sec'}">By Section</button><button type="button" class="chip" data-mode="state" aria-pressed="${ST.mode==='state'}">State Ranking</button></div>
+  <label class="tg"><input type="checkbox" id="off" ${ST.off?"checked":""}> Show preseason tournaments</label></div>${keyRow()}${quotaBox()}`;
+  if(ST.mode==="state")return h+stateTable(w,S);
+  if(ST.mode==="div")return h+divTable(w);
+  SECS.forEach(([c,nm])=>{
+    if(ST.sec!=="ALL"&&ST.sec!==c)return;
+    const q=qf(c,w),all=S[c];
+    let rows="";
+    all.forEach((g,i)=>{
+      const k=i+1;if(!matches(g,ST.q))return;
+      const [stl,cls]=status(k,q),b=best(g),names=g.m.map(wn).join(" / "),ranks=g.m.map(m=>m.b?`<span class="bu">(${m.r}*)</span>`:m.r).join(" / "),grade=g.m.map(m=>m.g).join(" / ");
+      const cif=esc(perWrestler(g,m=>m.f.replace(/\n/g," | "))),x27=esc(perWrestler(g,m=>m.x.replace(/\n/g," | "))),off=esc(perWrestler(g,m=>m.o.map(([l,v])=>l+": "+v).join("; ")));
+      rows+=`<tr class="${b==="G"?"P":b==="B"?"Q":""} ${k===q?"cut":""}"><td class="n">${k}</td><td class="n hl">${ranks}</td><td class="nm hl">${names}${b?`<span class="who">${b==="G"?"State placer":"State qualifier"}</span>`:""}</td><td class="hl">${esc(g.s)}</td><td class="n hl">${esc(grade)}</td><td class="n"><span class="st ${cls}">${stl}</span></td>${c==="SS"?`<td class="n"><b>${ssBr(k)}</b></td>`:""}<td class="cif hl">${cif}</td><td class="x27">${x27}</td>${ST.off?`<td class="off">${off}</td>`:""}</tr>`;
+    });
+    h+=`<section class="sec"><div class="sec-h"><h2>${esc(nm)}</h2><span class="meta">${q} spot${q===1?"":"s"}${c==="SD"&&q>Q.SD?" (includes Oakland's open spot)":""} &middot; ${all.length} ranked</span>${all.length<q?`<span class="open">${q-all.length} open spot${q-all.length===1?"":"s"}</span>`:""}</div>${rows?`<div class="tw"><table><thead><tr><th class="n">Sec</th><th class="n">State</th><th>Wrestler</th><th>School</th><th class="n">Gr</th><th class="n">Status</th>${c==="SS"?'<th class="n">Masters Bracket</th>':""}<th>CIF data (last season)</th><th>26-27 season data</th>${ST.off?"<th>Preseason tournaments</th>":""}</tr></thead><tbody>${rows}</tbody></table></div>`:`<div class="empty">${all.length?"No match in this section.":"No ranked wrestlers."}</div>`}</section>`+(c==="SS"?ssProj(all):"");
+  });
+  return h;
+}
+function stateTable(w,S){
+  const rows=[];
+  SECS.forEach(([c])=>S[c].forEach((g,i)=>{const k=i+1,[stl,cls]=status(k,qf(c,w));g.m.forEach(m=>{
+    if(ST.sec!=="ALL"&&ST.sec!==c)return;
+    if(ST.q&&!(m.n+" "+g.s).toLowerCase().includes(ST.q.toLowerCase()))return;
+    rows.push({g,m,c,k,stl,cls,shared:g.m.length>1})})}));
+  rows.sort((a,b)=>(a.m.fo||a.m.r)-(b.m.fo||b.m.r));
+  const body=rows.map(({g,m,c,k,stl,cls,shared})=>`<tr class="${m.k==="G"?"P":m.k==="B"?"Q":""}"><td class="n hl"><b>${rk(m)}</b></td><td class="nm hl">${wn(m)}${m.k?`<span class="who">${m.k==="G"?"State placer":"State qualifier"}</span>`:""}${shared?`<span class="who">Shares a spot with: ${esc(g.m.filter(x=>x!==m).map(x=>x.n).join(", "))}</span>`:""}</td><td class="hl">${esc(g.s)}</td><td class="n hl">${esc(m.g)}</td><td class="n">${c}</td><td class="n">${k}</td><td class="n"><span class="st ${cls}">${stl}</span></td><td class="cif hl">${esc(m.f.replace(/\n/g," | "))}</td><td class="x27">${esc(m.x.replace(/\n/g," | "))}</td>${ST.off?`<td class="off">${esc(m.o.map(([l,v])=>l+": "+v).join("; "))}</td>`:""}</tr>`).join("");
+  return `<section class="sec"><div class="sec-h"><h2>${w} lbs state ranking</h2><span class="meta">${rows.length} wrestler${rows.length===1?"":"s"}, all sections</span></div>${rows.length?`<div class="tw"><table><thead><tr><th class="n">State</th><th>Wrestler</th><th>School</th><th class="n">Gr</th><th class="n">Sec</th><th class="n">Sec rank</th><th class="n">Status</th><th>CIF data (last season)</th><th>26-27 season data</th>${ST.off?"<th>Preseason tournaments</th>":""}</tr></thead><tbody>${body}</tbody></table></div>`:`<div class="empty">No match.</div>`}</section>`;
+}
+function teamStats(){
+  const T={};
+  WEIGHTS.forEach(w=>{const S=bySec(w);SECS.forEach(([c])=>S[c].forEach((g,i)=>{
+    const t=T[g.t]||(T[g.t]={key:g.t,name:g.s,secs:new Set(),q:0,t8:0,p:0,qu:0,rows:0,wts:[]});
+    t.secs.add(c);t.rows++;
+    if(i+1<=qf(c,w)){t.q++;t.wts.push(w)}
+    t.t8+=g.m.filter(m=>!m.b&&m.r<=8).length;
+    const b=best(g);if(b==="G")t.p++;else if(b==="B")t.qu++;
+  }))});
+  Object.entries(T26).filter(([sc])=>sc!=="STATE"&&sc!=="EXTRA").forEach(([sec,o])=>(o.teams||[]).forEach(e=>{const key=e.k||keyFor(e.n,sec);const t=T[key]||(T[key]={key,name:e.n,secs:new Set(),q:0,t8:0,p:0,qu:0,rows:0,wts:[]});t.secs.add(sec);(t.r26||(t.r26=[])).push({sec,p:e.p,pts:e.pts,meet:o.meet,note:e.note})}));
+  ((T26.STATE||{}).teams||[]).forEach(e=>{const t=T[e.k]||(T[e.k]={key:e.k,name:e.n,secs:new Set([e.sec]),q:0,t8:0,p:0,qu:0,rows:0,wts:[]});t.st=e});
+  ((T26.EXTRA||{}).teams||[]).forEach(e=>{if(!T[e.k])T[e.k]={key:e.k,name:e.n,secs:new Set([e.sec]),q:0,t8:0,p:0,qu:0,rows:0,wts:[]}});
+  return Object.values(T);
+}
+const stTxt=t=>t.st?ord(t.st.p)+" · "+t.st.pts+" pts · "+t.st.pl+" placer"+(t.st.pl===1?"":"s"):"-"
+const r26txt=t=>(t.r26||[]).map(r=>r.sec+(r.p?" "+ord(r.p):"")+(r.pts!=null&&r.pts!==""?" · "+r.pts+" pts":"")).join("; ")||"-"
+const ord=p=>{p=+p;const v=p%100;return p+((v>=11&&v<=13)?"th":["th","st","nd","rd"][p%10]||"th")};
+const nsn=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+function keyFor(name,sec){for(const w of WEIGHTS)for(const g of DATA[w])if(g.c===sec&&nsn(g.s)===nsn(name))return g.t;return "x-"+nsn(name).replace(/ /g,"-")+"-"+sec.toLowerCase()}
+const badge=(k,name,big)=>LG[k]?`<img class="lg${big?" big":""}" src="${esc(LG[k])}" alt="" loading="lazy">`:`<span class="lg ini${big?" big":""}">${esc(name.replace(/[^A-Za-z ]/g,"").split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase())}</span>`;
+const slug=k=>k.replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function geoMap(key,name){
+  if(!GEO){if(!GEOQ){GEOQ=true;fetch("geo.json").then(r=>r.json()).then(g=>{GEO=g;if(ST.team===key)render()}).catch(()=>{})}return `<section class="sec"><div class="sec-h"><h2>Location</h2></div><p class="note">Loading map...</p></section>`}
+  const p=GEO.p[key];if(!p)return "";
+  const dots=Object.entries(GEO.p).filter(([k])=>k!==key).map(([k,v])=>`<circle cx="${v[0]}" cy="${v[1]}" r="1.7" class="gd"/>`).join("");
+  const r=15,id="lc"+String(key).replace(/[^a-z0-9]/gi,"");
+  const lg=LG[key]?`<clipPath id="${id}"><circle cx="${p[0]}" cy="${p[1]}" r="${r-1}"/></clipPath><circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="#fff"/><image href="${esc(LG[key])}" x="${p[0]-r+1}" y="${p[1]-r+1}" width="${2*r-2}" height="${2*r-2}" clip-path="url(#${id})" preserveAspectRatio="xMidYMid meet"/>`:`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="var(--accent)"/><text x="${p[0]}" y="${p[1]+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${esc(name.replace(/[^A-Za-z ]/g,"").split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase())}</text>`;
+  return `<section class="sec"><div class="sec-h"><h2>Location</h2><span class="meta">California</span></div><div class="gmap"><svg viewBox="0 0 ${GEO.w} ${GEO.h}" role="img" aria-label="Map of California with ${esc(name)} marked"><path d="${GEO.c}" class="gc"/><path d="${GEO.o}" class="go"/>${dots}<circle cx="${p[0]}" cy="${p[1]}" r="${r+3}" class="gh"/><circle cx="${p[0]}" cy="${p[1]}" r="${r}" class="gr"/>${lg}</svg></div><p class="note">Marker is placed at the school's city (approximate). Small dots are the other ranked schools.</p></section>`}
+function teamView(key){
+  const rows=[];let name="",secs=new Set();
+  WEIGHTS.forEach(w=>{const S=bySec(w);SECS.forEach(([c])=>S[c].forEach((g,i)=>{if(g.t!==key)return;name=g.s;secs.add(c);const k=i+1,[stl,cls]=status(k,qf(c,w));g.m.forEach(m=>rows.push({w,g,m,k,stl,cls,c,shared:g.m.length>1}))}))});
+  rows.sort((a,b)=>(+a.w)-(+b.w)||a.m.r-b.m.r);
+  const st=teamStats().find(t=>t.key===key);if(!name&&st){name=st.name;secs=st.secs}
+  const n=rows.length,spots=new Set(rows.filter(r=>r.k<=qf(r.c,r.w)).map(r=>r.w+r.c+r.k)).size,t8=rows.filter(r=>!r.m.b&&r.m.r<=8).length,pl=rows.filter(r=>r.m.k==="G").length,qu=rows.filter(r=>r.m.k==="B").length;
+  const body=rows.map(({w,g,m,k,stl,cls,c,shared})=>`<tr class="${m.k==="G"?"P":m.k==="B"?"Q":""}"><td class="n">${w}</td><td class="n hl">${rk(m)}</td><td class="nm hl">${wn(m)}${m.k?`<span class="who">${m.k==="G"?"State placer":"State qualifier"}</span>`:""}${shared?`<span class="who">Shares a spot with: ${esc(g.m.filter(x=>x!==m).map(x=>x.n).join(", "))}</span>`:""}</td><td class="n hl">${esc(m.g)}</td><td class="n hl">${c}</td><td class="n">${k}</td><td class="n"><span class="st ${cls}">${stl}</span></td><td class="cif hl">${esc(m.f.replace(/\n/g," | "))}</td><td class="x27">${esc(m.x.replace(/\n/g," | "))}</td>${ST.off?`<td class="off">${esc(m.o.map(([l,v])=>l+": "+v).join("; "))}</td>`:""}</tr>`).join("");
+  return `<div class="tools"><button type="button" class="btn" data-back="1">&larr; All teams</button><label class="tg"><input type="checkbox" id="off" ${ST.off?"checked":""}> Show preseason tournaments</label></div>
+  <h2 class="th2">${badge(key,name,true)}${esc(name)} <span class="sub2">${[...secs].join("/")}</span></h2>
+  <p class="note">${n} wrestler${n===1?"":"s"} listed &middot; ${spots} projected section qualifier${spots===1?"":"s"} &middot; ${t8} in the state top 8 &middot; ${pl} former placer${pl===1?"":"s"} &middot; ${qu} former qualifier${qu===1?"":"s"}. Sorted by weight, 106 to 285, then state rank. Sec rank is the position within the wrestler's section at his weight.</p>
+  ${geoMap(key,name)}
+  ${st&&st.r26?`<section class="sec"><div class="sec-h"><h2>2026 section data</h2></div><div class="tw"><table style="min-width:0"><thead><tr><th>Section</th><th>Meet</th><th class="n">Team finish</th><th class="n">Points</th><th>Notes</th></tr></thead><tbody>${st.r26.map(r=>`<tr><td>${esc(r.sec)}</td><td>${esc(r.meet||"")}</td><td class="n">${r.p?ord(r.p):"-"}</td><td class="n">${r.pts!=null?esc(r.pts):"-"}</td><td>${esc(r.note||"")}</td></tr>`).join("")}</tbody></table></div></section>`:`<p class="note">No 2026 section championship data added for this team yet.</p>`}
+  ${st&&st.st?`<section class="sec"><div class="sec-h"><h2>2026 state data</h2></div><div class="tw"><table style="min-width:0"><thead><tr><th>Meet</th><th class="n">Team place</th><th class="n">Points</th><th class="n">Placers (top 8)</th></tr></thead><tbody><tr><td>${esc((T26.STATE||{}).meet||"2026 CIF State")}</td><td class="n">${ord(st.st.p)}</td><td class="n">${esc(st.st.pts)}</td><td class="n">${st.st.pl}</td></tr></tbody></table></div></section>`:`<p class="note">No 2026 state tournament team data for this team.</p>`}
+  ${(()=>{const g=dGames(key);if(!g.length)return "";const lk=String(key).toLowerCase();return `<section class="sec"><div class="sec-h"><h2>26-27 Dual Record</h2><span class="meta">${dRec(key)}</span></div><div class="tw"><table style="min-width:0"><thead><tr><th>Date</th><th>Event</th><th>Opponent</th><th class="n">Result</th><th class="n">Score</th></tr></thead><tbody>${g.map(r=>{const me=String(r.a).toLowerCase()===lk,a=me?r.sa:r.sb,b=me?r.sb:r.sa,opp=me?r.b:r.a;return `<tr><td>${esc(r.d||"")}</td><td>${esc(r.e||"")}</td><td class="nm">${esc(dName(opp))}</td><td class="n"><b>${a>b?"W":a<b?"L":"T"}</b></td><td class="n">${a}-${b}</td></tr>`}).join("")}</tbody></table></div></section>`})()}
+  ${rows.length?"":`<p class="note">No ranked wrestlers currently.</p>`}
+  ${keyRow()}
+  ${rows.length?`<div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table><thead><tr><th class="n">Wt</th><th class="n">State</th><th>Wrestler</th><th class="n">Gr</th><th class="n">Sec</th><th class="n">Sec rank</th><th class="n">Status</th><th>CIF data (last season)</th><th>26-27 season data</th>${ST.off?"<th>Preseason tournaments</th>":""}</tr></thead><tbody>${body}</tbody></table></div>`:""}`;
+}
+function teamsView(){
+  if(ST.tv==="bracket")return tvTabs()+bracketView();
+  if(ST.tv==="div")return tvTabs()+divisionalsView();
+  if(ST.tv==="state")return tvTabs()+stateView();
+  if(ST.tv==="duals"||ST.tv==="rec")return tvTabs()+dualsView();
+  const L=teamStats().filter(t=>ST.teamSec==="ALL"||t.secs.has(ST.teamSec)).filter(t=>!ST.q||t.name.toLowerCase().includes(ST.q.toLowerCase()));
+  const k=ST.teamSort,d=ST.teamDir;
+  L.sort((a,b)=>(k==="name"?d*a.name.localeCompare(b.name):d*(a[k]-b[k]))||b.q-a.q||b.t8-a.t8);
+  const hd=(key,lab,cls="")=>`<th class="s ${cls}" data-sort="${key}" ${ST.teamSort===key?`aria-sort="${ST.teamDir===-1?"descending":"ascending"}"`:""}>${lab}</th>`;
+  return tvTabs()+`<div class="tools"><input type="search" id="q" placeholder="Search school" value="${esc(ST.q)}" aria-label="Search school"><div class="pills">${["ALL",...SECS.map(s=>s[0])].map(c=>`<button type="button" class="chip" data-tsec="${c}" aria-pressed="${ST.teamSec===c}">${c==="ALL"?"All sections":c}</button>`).join("")}</div></div>
+  <p class="note">Projected qualifiers = section spots a team's wrestlers fill across all 14 weights (a shared teammate row counts once, so the most a team can have is 14). Top 8 = individual wrestlers ranked 1-8 in the state. Click a column to sort, or click a team to see all of its wrestlers. Spots follow the quotas on the By Weight tab. Every team in each section is listed, including teams with no ranked wrestlers; the last two columns show the team's 2026 section championship finish and 2026 CIF State finish (place, points, placers).</p>
+  <div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table><thead><tr><th class="n">#</th>${hd("name","Team")}<th>Section</th>${hd("q","Proj. qualifiers","n")}${hd("t8","State top 8","n")}${hd("p","Former placers","n")}${hd("qu","Former qualifiers","n")}${hd("rows","Ranked rows","n")}<th>2026 section finish</th><th>2026 state finish</th></tr></thead><tbody>${L.slice(0,1000).map((t,i)=>`<tr><td class="n">${i+1}</td><td class="nm">${badge(t.key,t.name)}<a class="tl" href="#team-${slug(t.key)}" data-team="${esc(t.key)}">${esc(t.name)}</a></td><td>${[...t.secs].join("/")}</td><td class="n"><b>${t.q}</b></td><td class="n">${t.t8}</td><td class="n">${t.p}</td><td class="n">${t.qu}</td><td class="n">${t.rows}</td><td>${esc(r26txt(t))}</td><td>${esc(stTxt(t))}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function tvTabs(){return `<div class="tools"><div class="pills" role="group" aria-label="Team view">${[["sec","Section Qualifiers"],["div","Divisionals"],["state","State projection"],["duals","Duals Data"],["bracket","40-Team Bracket"]].map(([k,l])=>`<button type="button" class="pill" data-tv="${k}" aria-pressed="${ST.tv===k}">${l}</button>`).join("")}</div></div>`}
+function stateView(){
+  if(!SP)return `<div class="empty">State projection data did not load.</div>`;
+  const q=ST.q.toLowerCase();
+  const L=SP.teams.map((t,i)=>({...t,rk:i+1})).filter(t=>(ST.ssec==="ALL"||t.c===ST.ssec)&&(!q||t.n.toLowerCase().includes(q)));
+  const pc=x=>x>=0.995?"99%+":x<0.005?(x>0?"<1%":"0%"):Math.round(x*100)+"%";
+  const rows=L.slice(0,150).map(t=>`<tr><td class="n"><b>${t.rk}</b></td><td class="nm">${badge(t.k,t.n)}<a class="tl" href="#team-${slug(t.k)}" data-team="${esc(t.k)}">${esc(t.n)}</a></td><td>${esc(t.c)}</td><td class="n hl"><b>${t.pts}</b></td><td class="n">${t.lo} - ${t.hi}</td><td class="n">${pc(t.win)}</td><td class="n">${pc(t.top3)}</td><td class="n">${t.pl}</td><td class="n">${t.ch}</td><td class="n">${t.q}</td><td class="cif">${esc(t.w.slice(0,4).map(x=>x.w+" "+x.n+" ("+x.p+")").join("; "))}</td></tr>`).join("");
+  return `<div class="tools"><input type="search" id="q" placeholder="Search school" value="${esc(ST.q)}" aria-label="Search school"><div class="pills">${["ALL",...SECS.map(s=>s[0])].map(c=>`<button type="button" class="chip" data-ssec="${c}" aria-pressed="${ST.ssec===c}">${c==="ALL"?"All sections":c}</button>`).join("")}</div></div>
+  <p class="note"><b>If the CIF State tournament were held today.</b> Each weight is filled with the projected qualifiers from the section spots on the By Weight tab and seeded by state rank. The bracket is simulated ${SP.sims.toLocaleString()} times (higher-ranked wrestlers are favored, and bigger gaps make bonus points more likely) and the table shows average team points. Scoring: championship win 2, consolation win 1 (no points for the 3rd, 5th and 7th place matches or the final), a bye scores only if the wrestler wins their next match, bonus 2 for a fall/forfeit/default/DQ, 1.5 for a tech fall, 1 for a major decision, placement points 16-12-9-7-5-3-2-1 for 1st-8th. Only the highest-ranked wrestler from a school scores at each weight. Range = middle 80% of simulated outcomes. Team deductions are not modeled. This is a ranking-based projection, not a prediction of results.</p>
+  <div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table><thead><tr><th class="n">#</th><th>Team</th><th>Sec</th><th class="n">Proj. points</th><th class="n">Range</th><th class="n">Wins title</th><th class="n">Top 3</th><th class="n">Proj. placers</th><th class="n">Proj. champs</th><th class="n">Scoring wts</th><th>Top projected scorers (pts)</th></tr></thead><tbody>${rows}</tbody></table></div>${L.length>150?`<p class="note more">Showing the top 150 teams. Search or filter by section to see the rest.</p>`:""}`;
+}
+function dBout(a,b,w,F,nm){
+  const out={};const add=(x,y,p)=>{const k=x+","+y;out[k]=(out[k]||0)+p};
+  const sa=a?[[0,1]]:[["F",F],["X",1-F]],sb=b?[[0,1]]:[["F",F],["X",1-F]];
+  for(const [ka,pa] of sa)for(const [kb,pb] of sb){const pr=pa*pb;
+    if(ka==="F"&&kb==="F"){add(0,0,pr);continue}
+    if(ka==="F"){add(0,6,pr);continue}
+    if(kb==="F"){add(6,0,pr);continue}
+    const ra=a?a[0]:nm[w]+20,rb=b?b[0]:nm[w]+20,dd=0.75*(Math.log(rb)-Math.log(ra)),p=1/(1+Math.exp(-dd)),x=Math.min(1,Math.abs(dd)/2.2);
+    const fa=.12+.33*x,tf=.04+.11*x,mj=.18+.06*x,dc=1-fa-tf-mj;
+    for(const [pt,q] of [[6,fa],[5,tf],[4,mj],[3,dc]]){add(pt,0,pr*p*q);add(0,pt,pr*(1-p)*q)}
+  }
+  return out;
+}
+function dDual(A,B){
+  let dist={"0,0":1};const rows=[];
+  for(const w of DU.weights){
+    const bd=dBout(A.l[w],B.l[w],w,DU.fm,DU.nmax);let ea=0,eb=0,wa=0;
+    for(const k in bd){const [x,y]=k.split(",").map(Number);ea+=x*bd[k];eb+=y*bd[k];if(x>y)wa+=bd[k]}
+    rows.push({w,a:A.l[w],b:B.l[w],ea,eb,wa});
+    const nd={};for(const k in dist){const [sa,sb]=k.split(",").map(Number);for(const j in bd){const [x,y]=j.split(",").map(Number);const kk=(sa+x)+","+(sb+y);nd[kk]=(nd[kk]||0)+dist[k]*bd[j]}}
+    dist=nd;
+  }
+  let win=0,tie=0,ea=0,eb=0;for(const k in dist){const [a,b]=k.split(",").map(Number);ea+=a*dist[k];eb+=b*dist[k];if(a>b)win+=dist[k];else if(a===b)tie+=dist[k]}
+  return {win:win+tie/2,ea,eb,rows};
+}
+function dGames(k){k=String(k).toLowerCase();return ((DU&&DU.results)||[]).filter(r=>String(r.a).toLowerCase()===k||String(r.b).toLowerCase()===k).sort((x,y)=>(y.d||"").localeCompare(x.d||""))}
+function dRec(k){const g=dGames(k);if(!g.length)return "-";let w=0,l=0,t=0;g.forEach(r=>{const me=String(r.a).toLowerCase()===String(k).toLowerCase(),a=me?r.sa:r.sb,b=me?r.sb:r.sa;if(a>b)w++;else if(a<b)l++;else t++});return w+"-"+l+(t?"-"+t:"")}
+function dName(k){const T=DU&&DU.teams.find(t=>t.k===k);return T?T.n:k}
+function dualsView(){
+  if(!DU)return `<div class="empty">Duals projection data did not load.</div>`;
+  const q=ST.q.toLowerCase();
+  const DV=ST.ddv!=="ALL"&&DU.div&&DU.div[ST.ddv]?DU.div[ST.ddv]:null,TL=DV||DU.teams;
+  const L=TL.map((t,i)=>({...t,rk:t.win==null?"-":i+1})).filter(t=>!q||t.n.toLowerCase().includes(q));
+  const opt=sel=>`<option value="">Choose a team</option>`+TL.map(t=>`<option value="${esc(t.k)}" ${sel===t.k?"selected":""}>${esc(t.n)}</option>`).join("");
+  const A=TL.find(t=>t.k===ST.da),B=TL.find(t=>t.k===ST.db);
+  let mu="";
+  if(A&&B&&A!==B){const r=dDual(A,B);const pc=x=>Math.round(x*100)+"%";
+    mu=`<section class="sec"><div class="sec-h"><h2>${esc(A.n)} vs ${esc(B.n)}</h2><span class="meta">${esc(A.n)} wins ${pc(r.win)} &middot; projected score ${r.ea.toFixed(1)}-${r.eb.toFixed(1)}</span></div><div class="tw"><table style="min-width:560px"><thead><tr><th class="n">Wt</th><th>${esc(A.n)}</th><th>${esc(B.n)}</th><th class="n">${esc(A.n)} win %</th><th class="n">Proj. points</th></tr></thead><tbody>${r.rows.map(x=>`<tr><td class="n">${x.w}</td><td class="nm">${x.a?"#"+x.a[0]+" "+esc(x.a[1]):"<span class=who>No ranked wrestler</span>"}</td><td class="nm">${x.b?"#"+x.b[0]+" "+esc(x.b[1]):"<span class=who>No ranked wrestler</span>"}</td><td class="n">${pc(x.wa)}</td><td class="n">${x.ea.toFixed(1)} - ${x.eb.toFixed(1)}</td></tr>`).join("")}</tbody></table></div></section>`}
+  else if(A&&B)mu=`<p class="note">Choose two different teams.</p>`;
+  const rows=L.map(t=>`<tr><td class="n"><b>${t.rk}</b></td><td class="nm">${badge(t.k,t.n)}<a class="tl" href="#team-${slug(t.k)}" data-team="${esc(t.k)}">${esc(t.n)}</a></td><td>${esc(t.c)}</td><td class="n">${dRec(t.k)}</td><td class="n hl"><b>${t.win==null?"-":Math.round(t.win*100)+"%"}</b></td><td class="n">${t.ew.toFixed(1)}-${t.el.toFixed(1)}</td><td class="n">${t.pf.toFixed(1)}</td><td class="n">${t.pa.toFixed(1)}</td><td class="n">${(t.pf-t.pa>0?"+":"")+(t.pf-t.pa).toFixed(1)}</td><td class="n">${t.ww}</td></tr>`).join("");
+  return `<div class="tools"><input type="search" id="q" placeholder="Search school" value="${esc(ST.q)}" aria-label="Search school"></div>
+  <p class="note"><b>Dual meet projection.</b> Each team's lineup is its highest-ranked wrestler at each of the 14 weights. Every team is projected against every other team in the list, and the table shows the average dual win chance, the projected record against that field, and average team points each way. Team points per bout: fall, forfeit, injury default or DQ 6; tech fall 5; major decision 4; decision 3; double forfeit 0. A weight where a team has no ranked wrestler is treated as a forfeit ${Math.round(DU.fm*100)}% of the time and as an unranked wrestler otherwise. The 40 highest-ranked teams (by this measure, among teams with ranked wrestlers at 5 or more weights) are listed. Teams are ordered by dual win %, with one exception: when two neighboring teams are within 5 points and have wrestled each other this season, the winner of that dual is listed first. Pick two teams below to see a matchup.</p>
+  ${DU.div?`<div class="tools"><div class="pills" role="group" aria-label="Dual division">${[["ALL","Top 40 Statewide"],...Object.keys(DU.div).map(k=>[k,"SS Division "+k])].map(([k,l])=>`<button type="button" class="chip" data-ddv="${k}" aria-pressed="${ST.ddv===k}">${l}</button>`).join("")}</div></div>${DV?`<p class="note"><b>CIF-SS Dual Championship Division ${ST.ddv}.</b> Teams are projected only against the other teams in this division, using each team's highest-ranked wrestler at each weight. Teams with no ranked wrestlers are listed last.</p>`:""}`:""}<div class="tools"><select id="da" aria-label="Team A">${opt(ST.da)}</select><button type="button" class="btn" data-dswap="1">Swap</button><select id="db" aria-label="Team B">${opt(ST.db)}</select></div>${mu}
+  <div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table><thead><tr><th class="n">#</th><th>Team</th><th>Sec</th><th class="n">26-27 Dual Record</th><th class="n">Dual win %</th><th class="n">Proj. record</th><th class="n">Pts for</th><th class="n">Pts against</th><th class="n">Margin</th><th class="n">Weights ranked</th></tr></thead><tbody>${rows}</tbody></table></div>${recView(true)}`;
+}
+function recView(inner){
+  if(!DU)return `<div class="empty">Duals data did not load.</div>`;
+  const R=(DU.results||[]).slice().sort((x,y)=>(y.d||"").localeCompare(x.d||""));
+  const T=Object.fromEntries(DU.teams.map(t=>[t.k,t]));
+  const nm=k=>T[k]?T[k].n:k;
+  const pc=x=>Math.round(x*100)+"%";
+  const rec={};
+  const add=(k,w,l,pf,pa)=>{const r=rec[k]||(rec[k]={w:0,l:0,t:0,pf:0,pa:0});if(w>l)r.w++;else if(w<l)r.l++;else r.t++;r.pf+=pf;r.pa+=pa};
+  R.forEach(r=>{add(r.a,r.sa,r.sb,r.sa,r.sb);if(!r.o)add(r.b,r.sb,r.sa,r.sb,r.sa)});
+  const bw={},lo={};
+  R.forEach(r=>{if(r.sa===r.sb)return;const w=r.sa>r.sb?r.a:r.b,l=r.sa>r.sb?r.b:r.a,hi=Math.max(r.sa,r.sb),low=Math.min(r.sa,r.sb);(bw[w]=bw[w]||[]).push(nm(l)+" "+hi+"-"+low);if(!r.o)(lo[l]=lo[l]||[]).push(nm(w)+" "+low+"-"+hi)});
+  const lst=a=>a&&a.length?a.map(esc).join("<br>"):"-";
+  const q=ST.q.toLowerCase();
+  const rows=Object.keys(rec).filter(k=>!q||nm(k).toLowerCase().includes(q)).sort((a,b)=>(rec[b].w-rec[b].l)-(rec[a].w-rec[a].l)||rec[b].w-rec[a].w).map(k=>{const r=rec[k],t=T[k];return `<tr><td class="nm">${t?badge(t.k,t.n)+`<a class="tl" href="#team-${slug(t.k)}" data-team="${esc(t.k)}">${esc(t.n)}</a>`:esc(k)}</td><td class="n"><b>${r.w}-${r.l}${r.t?"-"+r.t:""}</b></td><td class="n">${r.pf}</td><td class="n">${r.pa}</td><td class="n">${r.pf-r.pa>0?"+":""}${r.pf-r.pa}</td><td>${lst(bw[k])}</td><td>${lst(lo[k])}</td></tr>`}).join("");
+  const log=R.filter(r=>!q||(nm(r.a)+" "+nm(r.b)).toLowerCase().includes(q)).map(r=>{
+    let pj="";const A=T[r.a],B=T[r.b];
+    if(A&&B){const p=dDual(A,B).win,aw=r.sa>r.sb,fav=p>=.5?r.a:r.b;pj=`<td class="n">${esc(nm(fav))} ${pc(Math.max(p,1-p))}</td><td class="n">${(r.sa===r.sb)?"-":((r.sa>r.sb)===(p>=.5)?"As projected":"Upset")}</td>`}else pj=`<td class="n">-</td><td class="n">-</td>`;
+    const aw=r.sa>r.sb,bw=r.sb>r.sa;
+    return `<tr><td>${esc(r.d||"")}</td><td>${esc(r.e||"")}</td><td class="nm">${aw?"<b>":""}${esc(nm(r.a))}${aw?"</b>":""}</td><td class="n">${r.sa}-${r.sb}</td><td class="nm">${bw?"<b>":""}${esc(nm(r.b))}${bw?"</b>":""}</td>${pj}</tr>`}).join("");
+  if(!R.length)return `<p class="note"><b>Dual record.</b> No dual results recorded yet. Send dual results (date, event, both teams and the team score) and they will be added here, with each team's record and how the result compared with the projection.</p>`;
+  return `<p class="note"><b>Dual record.</b> Results of dual meets between ranked teams, with each team's record and how each result compared with the Duals projection.</p>
+  <div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table style="min-width:640px"><thead><tr><th>Team</th><th class="n">Record</th><th class="n">Pts for</th><th class="n">Pts against</th><th class="n">Margin</th><th>Beat</th><th>Lost to</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <section class="sec"><div class="sec-h"><h2>Results</h2><span class="meta">${R.length} dual${R.length===1?"":"s"}</span></div><div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table style="min-width:640px"><thead><tr><th>Date</th><th>Event</th><th>Team</th><th class="n">Score</th><th>Team</th><th class="n">Projected favorite</th><th class="n">Outcome</th></tr></thead><tbody>${log}</tbody></table></div></section>`;
+}
+let BR={};try{BR=JSON.parse(lsGet("br40")||"{}")||{}}catch(e){BR={}}
+const brSave=()=>lsSet("br40",JSON.stringify(BR));
+const BR32=[[1,32],[16,17],[8,25],[9,24],[4,29],[13,20],[5,28],[12,21],[2,31],[15,18],[7,26],[10,23],[3,30],[14,19],[6,27],[11,22]];
+const BDIV=[["C","Championship",1],["G","Gold",9],["S","Silver",17],["B","Bronze",25],["K","Copper",33]];
+const PCache={},P8C={};
+const ECache={};
+function brE(a,b){const k=a.k+"|"+b.k;if(ECache[k]!=null)return ECache[k];let e=0;for(const w of DU.weights){const bd=dBout(a.l[w],b.l[w],w,DU.fm,DU.nmax);for(const j in bd){const [x,y]=j.split(",").map(Number);e+=(x-y)*bd[j]}}return ECache[k]=e}
+function brP(a,b){const k=a.k+"|"+b.k;return PCache[k]!=null?PCache[k]:(PCache[k]=dDual(a,b).win)}
+function brDraw(){
+  const T=DU.teams.slice(0,40),sec=T.map(t=>t.c),o=T.map((t,i)=>i),g=k=>k<8?0:k<24?1:2;
+  const cost=()=>{let c=0;for(let s=25;s<=32;s++){const a=o[s-1],b=o[64-s],top=o[32-s];c+=1000*(sec[a]===sec[b])+30*((sec[a]===sec[top])+(sec[b]===sec[top]))}for(let s=9;s<=16;s++)c+=1000*(sec[o[s-1]]===sec[o[32-s]]);for(let i=0;i<40;i++)c+=10*Math.abs(o[i]-i)**1.5;return c};
+  let best=cost();
+  for(let it=0;it<200;it++){let mv=null;for(let i=8;i<40;i++)for(let j=i+1;j<40;j++){if(g(i)!==g(j)||Math.abs(o[i]-j)>4||Math.abs(o[j]-i)>4)continue;[o[i],o[j]]=[o[j],o[i]];const c=cost();[o[i],o[j]]=[o[j],o[i]];if(c<best-1e-9){best=c;mv=[i,j]}}if(!mv)break;const [i,j]=mv;[o[i],o[j]]=[o[j],o[i]]}
+  return o.map((ti,i)=>({...T[ti],seed:i+1,rk:ti+1}));
+}
+function brBuild(){
+  const S=brDraw(),M={},played=new Set(),pk=(a,b)=>[a.k,b.k].sort().join("|");
+  const mk=(id,lab,a,b,pa,pb)=>{const m={id,lab,a:a||null,b:b||null,pa,pb,w:null,l:null},r=BR[id];if(m.a&&m.b){if(r===m.a.k){m.w=m.a;m.l=m.b}else if(r===m.b.k){m.w=m.b;m.l=m.a}if(m.w)played.add(pk(m.a,m.b))}return M[id]=m};
+  const bySeed=L=>L.slice().sort((x,y)=>x.seed-y.seed);
+  const pair8=L=>{const mk8=L.map(t=>t.k).join(",")+"#"+L.flatMap((a,i)=>L.slice(i+1).filter(b=>played.has(pk(a,b))).map(b=>pk(a,b))).join(",");if(P8C[mk8])return P8C[mk8].map(p=>p.map(k=>L.find(t=>t.k===k)));const res=pair8x(L);P8C[mk8]=res.map(p=>p.map(t=>t.k));return res};
+  const pair8x=L=>{const met=(a,b)=>played.has(pk(a,b)),bad=(a,b)=>(met(a,b)?100:0)+(a.c===b.c?1:0),Wn=(a,b)=>brE(a,b)>=0?[a,b]:[b,a],ideal=[0,7,3,4,2,5,1,6];let best=null;
+    const ev=perm=>{const t=perm.map(i=>L[i]),pr=[[t[0],t[1]],[t[2],t[3]],[t[4],t[5]],[t[6],t[7]]];let c=pr.reduce((a,p)=>a+bad(...p),0);if(best&&c>=100&&best[0]<100)return;
+      const q=pr.map(p=>Wn(...p)),s1=Wn(q[0][0],q[1][0]),s2=Wn(q[2][0],q[3][0]),c1=Wn(q[0][1],q[1][1]),c2=Wn(q[2][1],q[3][1]);
+      c+=40*[s1,s2,c1,c2,[s1[0],s2[0]],[s1[1],s2[1]],[c1[0],c2[0]],[c1[1],c2[1]]].filter(([a,b])=>met(a,b)).length+0.01*perm.reduce((a,v,k)=>a+Math.abs(v-ideal[k]),0);
+      if(!best||c<best[0])best=[c,pr]};
+    const rec=(perm,used)=>{if(perm.length===8)return ev(perm);for(let i=1;i<8;i++)if(!used[i]){used[i]=1;perm.push(i);rec(perm,used);perm.pop();used[i]=0}};
+    rec([0],[1,0,0,0,0,0,0,0]);return best[1]};
+  const pair=(L,eight)=>{if(eight)return pair8(L);const P=eight?[[0,7],[3,4],[2,5],[1,6]]:L.slice(0,L.length/2).map((_,i)=>[i,L.length-1-i]),pr=P.map(([i,j])=>[L[i],L[j]]),bad=(a,b)=>(played.has(pk(a,b))?100:0)+(a.c===b.c?1:0);
+    const sw=(p,i,q,j)=>{const t=pr[p][i];pr[p][i]=pr[q][j];pr[q][j]=t};
+    for(let it=0;it<30;it++){let bg=0,mv=null;for(let p=0;p<pr.length;p++)for(let q=p+1;q<pr.length;q++)for(let i=0;i<2;i++)for(let j=0;j<2;j++){const b0=bad(...pr[p])+bad(...pr[q]);sw(p,i,q,j);const g=b0-bad(...pr[p])-bad(...pr[q])-0.001*(q-p)-0.002*(2-i-j);sw(p,i,q,j);if(g>bg+1e-9){bg=g;mv=[p,i,q,j]}}if(!mv)break;sw(...mv)}
+    return pr};
+  const P={};for(let s=25;s<=32;s++)P[s]=mk("P"+s,"Prelim #"+s+" v #"+(65-s),S[s-1],S[64-s]);
+  const line=s=>s<=24?S[s-1]:P[s].w,lph=s=>s<=24?"":"W #"+s+"/#"+(65-s);
+  const R32=BR32.map(([x,y],i)=>mk("R"+(i+1),"R32 · "+(i+1),line(x),line(y),lph(x),lph(y)));
+  const R16=[0,1,2,3,4,5,6,7].map(i=>mk("S"+(i+1),"R16 · "+(i+1),R32[2*i].w,R32[2*i+1].w,"W R32-"+(2*i+1),"W R32-"+(2*i+2)));
+  const all=(A,f)=>A.every(m=>m[f])?A.map(m=>m[f]):null;
+  const rl=all(R32,"l"),CO=rl?pair(bySeed(rl),false):null;
+  const K=[0,1,2,3,4,5,6,7].map(i=>mk("X"+(i+1),"Consolation · "+(i+1),CO&&CO[i][0],CO&&CO[i][1],"R32 loser","R32 loser"));
+  const pl=all(Object.values(P),"l"),QO=pl?pair(bySeed(pl),true):null;
+  const Q=[0,1,2,3].map(i=>mk("Q"+(i+1),"Copper opener · "+(i+1),QO&&QO[i][0],QO&&QO[i][1],"Prelim loser","Prelim loser"));
+  const place=(d,slots,ph)=>{
+    const q=[0,1,2,3].map(i=>mk(d+"q"+(i+1),"Quarterfinal "+(i+1),slots[2*i],slots[2*i+1],ph[2*i],ph[2*i+1]));
+    const s=[0,1].map(i=>mk(d+"s"+(i+1),"Semifinal "+(i+1),q[2*i].w,q[2*i+1].w,"W QF"+(2*i+1),"W QF"+(2*i+2)));
+    const c=[0,1].map(i=>mk(d+"c"+(i+1),"Consolation semi "+(i+1),q[2*i].l,q[2*i+1].l,"L QF"+(2*i+1),"L QF"+(2*i+2)));
+    const f=[[s[0].w,s[1].w,"W SF1","W SF2"],[s[0].l,s[1].l,"L SF1","L SF2"],[c[0].w,c[1].w,"W CS1","W CS2"],[c[0].l,c[1].l,"L CS1","L CS2"]].map(([a,b,x,y],i)=>mk(d+"f"+(2*i+1),"",a,b,x,y));
+    return {q,s,c,f}};
+  const seeded=(L,nm)=>{const pr=L?pair(L,true):null,sl=[],ph=[],ord=[1,8,4,5,3,6,2,7];for(let i=0;i<4;i++){sl.push(pr&&pr[i][0],pr&&pr[i][1]);ph.push(nm+" #"+ord[2*i],nm+" #"+ord[2*i+1])}return [sl,ph]};
+  const D={};
+  D.C=place("C",R16.map(m=>m.w),R16.map((m,i)=>"W R16-"+(i+1)));
+  const r16l=all(R16,"l");D.G=place("G",...seeded(r16l&&bySeed(r16l),"Gold"));
+  const kw=all(K,"w"),kl=all(K,"l");D.S=place("S",...seeded(kw&&bySeed(kw),"Silver"));D.B=place("B",...seeded(kl&&bySeed(kl),"Bronze"));
+  const qw=all(Q,"w"),ql=all(Q,"l");D.K=place("K",...seeded(qw&&ql&&[...bySeed(qw),...bySeed(ql)],"Copper"));
+  const places=Array(40).fill(null);BDIV.forEach(([d,,b])=>D[d].f.forEach((m,i)=>{if(m.w){places[b-1+2*i]=m.w;places[b+2*i]=m.l}}));
+  return {S,M,P,R32,R16,K,Q,D,places};
+}
+function brFill(){for(let i=0;i<12;i++){const {M}=brBuild();let ch=0;for(const id in M){const m=M[id];if(m.a&&m.b&&!m.w){BR[id]=brP(m.a,m.b)>=.5?m.a.k:m.b.k;ch++}}if(!ch)break}brSave()}
+function brCard(m,lab){
+  const both=m.a&&m.b,side=(t,ph)=>t?`<button type="button" class="tm ${m.w?(m.w===t?"win":"lose"):""}" data-bw="${esc(m.id)}" data-bk="${esc(t.k)}" ${both?"":"disabled"}><span class="sd">${t.seed}</span><span class="tn">${esc(t.n)}</span><span class="sc">${esc(t.c)}</span></button>`:`<div class="tm tbd">${esc(ph||"TBD")}</div>`;
+  let pj="";if(both&&!m.w){const p=brP(m.a,m.b);pj=`<div class="pj">Projected: ${esc((p>=.5?m.a:m.b).n)} ${Math.round(Math.max(p,1-p)*100)}%</div>`}
+  const ss=both&&m.a.c===m.b.c;
+  return `<div class="mc${ss?" ss":""}"><div class="ml"><span>${esc(lab||m.lab)}</span>${ss?"<span>Same section</span>":""}</div>${side(m.a,m.pa)}${side(m.b,m.pb)}${pj}</div>`;
+}
+const bcol=(h,cards)=>`<div class="bcol"><h4>${h}</h4><div class="bcards">${cards.join("")}</div></div>`;
+function bracketView(){
+  if(!DU||DU.teams.length<40)return `<div class="empty">The bracket needs 40 teams in the Duals data.</div>`;
+  const {S,P,R32,R16,K,Q,D,places}=brBuild();
+  const pre=S.slice(24),cnt={};pre.forEach(t=>cnt[t.c]=(cnt[t.c]||0)+1);const [ms,mn]=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0];
+  const conf=[...Object.values(P).map(m=>[m.a,m.b]),...BR32.filter(([x])=>x>8).map(([x,y])=>[S[x-1],S[y-1]])].filter(([a,b])=>a.c===b.c).length;
+  const moved=S.filter(t=>t.seed!==t.rk);
+  const done=Object.keys(BR).length;
+  const sched=[["1","Round 1","Preliminary duals: seeds 25-40 (seeds 1-24 have byes)",8],["1","Round 2","Round of 32",16],["1","Round 3","Round of 16 (8), consolation round for R32 losers (8), Copper openers for prelim losers (4)",20],["2","Round 4","Placement quarterfinals, all five divisions",20],["2","Round 5","Semifinals and consolation semis, all five divisions",20],["2","Round 6","Placement finals: 1st, 3rd, 5th and 7th of each division",20]];
+  const mats=ST.bm||10,mins=ST.bt||75,dayT=d=>sched.filter(r=>r[0]===d).reduce((a,r)=>a+Math.ceil(r[3]/mats)*mins,0),hm=m=>Math.floor(m/60)+"h"+(m%60?" "+(m%60)+"m":"");
+  const quads=[["Quadrant 1","#1 seed",0],["Quadrant 2","#4 seed",4],["Quadrant 3","#2 seed",8],["Quadrant 4","#3 seed",12]];
+  const quad=([nm,top,o])=>{const r=R32.slice(o,o+4),pc=BR32.slice(o,o+4).map(([x,y])=>y>=25?brCard(P[y]):`<div class="mc sp" aria-hidden="true"></div>`);
+    return `<section class="sec"><div class="sec-h"><h2>${nm}</h2><span class="meta">${top} &middot; ${o<8?"top half":"bottom half"}</span></div><div class="bk">${bcol("Round 1 &middot; Prelims",pc)}${bcol("Round 2 &middot; Round of 32",r.map(m=>brCard(m)))}${bcol("Round 3 &middot; Round of 16",R16.slice(o/2,o/2+2).map(m=>brCard(m)))}${bcol("Advances to",[0,1].map(i=>{const m=R16[o/2+i];return `<div class="adv">${m.w?`<b>${esc(m.w.n)}</b> to Championship 1-8`:"Winner: Championship 1-8"}<br>${m.l?`<b>${esc(m.l.n)}</b> to Gold 9-16`:"Loser: Gold 9-16"}</div>`}))}</div></section>`};
+  const div=([d,nm,b])=>{const x=D[d];
+    return `<section class="sec"><div class="sec-h"><h2>${nm} division</h2><span class="meta">Places ${b}-${b+7}</span></div><div class="bk">${bcol("Round 4 &middot; Quarterfinals",x.q.map(m=>brCard(m)))}${bcol("Round 5 &middot; Semifinals",x.s.map(m=>brCard(m)))}${bcol("Round 5 &middot; Consolation semis",x.c.map(m=>brCard(m)))}${bcol("Round 6 &middot; Placement",x.f.map((m,i)=>brCard(m,ord(b+2*i)+" / "+ord(b+2*i+1)+" place")))}</div></section>`};
+  return `<p class="note"><b>40-team dual tournament.</b> The top 40 teams from the Duals projection fill a 64-line seeded bracket. Seeds 1-24 get first-round byes, and seeds 25-40 wrestle eight preliminary duals. Standard seeding keeps the top four seeds in different quadrants and puts #1 and #2 in opposite halves. Click a team to record it as the winner of a dual (saved in this browser), or fill the whole bracket with the projected favorites.</p>
+  <div class="tools"><button type="button" class="btn" data-brfill="1">Fill with projected winners</button><button type="button" class="btn" data-brclear="1" ${done?"":"disabled"}>Clear results</button><span class="note" style="margin:0">${done} result${done===1?"":"s"} recorded</span></div>
+  <section class="sec"><div class="sec-h"><h2>Format</h2><span class="meta">104 duals over two days &middot; every team wrestles at least 5</span></div><div class="tw"><table style="min-width:560px"><thead><tr><th class="n">Day</th><th>Round</th><th>Duals</th><th class="n">Count</th><th class="n">Waves</th></tr></thead><tbody>${sched.map(r=>`<tr><td class="n">${r[0]}</td><td class="nm">${r[1]}</td><td>${r[2]}</td><td class="n">${r[3]}</td><td class="n">${Math.ceil(r[3]/mats)}</td></tr>`).join("")}</tbody></table></div>
+  <div class="tools" style="margin:10px 12px"><label class="tg">Mats <input type="number" id="bm" min="1" max="30" value="${mats}" style="width:70px"></label><label class="tg">Minutes per dual <input type="number" id="bt" min="30" max="180" value="${mins}" style="width:80px"></label><span class="note" style="margin:0">Day 1 about ${hm(dayT("1"))} of wrestling, day 2 about ${hm(dayT("2"))}.</span></div>
+  <p class="note" style="margin:0 12px 12px">Duals per team: seeds 1-24 wrestle 5 (R32, Round 3, then 3 placement duals). Prelim winners wrestle 6. Prelim losers wrestle 5 (prelim, Copper opener, 3 placement duals). No team wrestles more than 3 duals on day 2 or 3 on day 1. Divisions: Round of 16 winners go to Championship (1-8) and losers to Gold (9-16). Round of 32 losers meet in a consolation round (highest seed against lowest); winners go to Silver (17-24) and losers to Bronze (25-32). Prelim losers wrestle a Copper opener, then the four winners are seeded 1-4 and the four losers 5-8 in Copper (33-40). Each division is an 8-team bracket with full placement, so every team gets exactly 3 duals on day 2. Championship keeps its bracket; the other divisions are re-seeded by original seed (1v8, 4v5, 3v6, 2v7), with teams swapped to avoid rematches first and same-section duals second.</p></section>
+  <details class="quota" open><summary>Seeds (${conf} same-section first dual${conf===1?"":"s"}${mn>8?`, the minimum possible: ${mn} of the 16 prelim teams are ${esc(ms)}`:""})</summary>
+  <p class="note" style="margin:8px 0">${moved.length?`Seeds were moved the fewest lines possible so teams from the same section avoid each other in their first dual: ${moved.map(t=>`${esc(t.n)} #${t.rk} to #${t.seed}`).join(", ")}. Seeds 1-8 are never moved, and no team crosses the bye line.`:"No seed changes were needed to keep sections apart."}</p>
+  <div class="tw"><table style="min-width:0"><thead><tr><th class="n">Seed</th><th>Team</th><th class="n">Sec</th><th class="n">Duals rank</th><th>Round 1</th></tr></thead><tbody>${S.map(t=>`<tr><td class="n"><b>${t.seed}</b></td><td class="nm">${badge(t.k,t.n)}${esc(t.n)}</td><td class="n">${esc(t.c)}</td><td class="n">${t.rk}${t.rk!==t.seed?" *":""}</td><td>${t.seed<=24?"Bye":"Prelim v #"+(65-t.seed)+" "+esc(S[64-t.seed].n)}</td></tr>`).join("")}</tbody></table></div></details>
+  <h2 class="th2">Day 1 &middot; Championship bracket</h2>${quads.map(quad).join("")}
+  <section class="sec"><div class="sec-h"><h2>Round 3 &middot; Consolation and Copper openers</h2><span class="meta">Paired once Rounds 1 and 2 are complete</span></div><div class="bk">${bcol("R32 losers &middot; winners to Silver, losers to Bronze",K.slice(0,4).map(m=>brCard(m)))}${bcol("&nbsp;",K.slice(4).map(m=>brCard(m)))}${bcol("Copper openers &middot; prelim losers",Q.map(m=>brCard(m)))}</div></section>
+  <h2 class="th2">Day 2 &middot; Placement divisions</h2>${BDIV.map(div).join("")}
+  <section class="sec"><div class="sec-h"><h2>Final standings</h2><span class="meta">${places.filter(Boolean).length} of 40 placed</span></div><div class="tw"><table style="min-width:0"><thead><tr><th class="n">Place</th><th>Team</th><th class="n">Seed</th><th>Division</th></tr></thead><tbody>${places.map((t,i)=>`<tr><td class="n"><b>${ord(i+1)}</b></td><td class="nm">${t?esc(t.n):"<span class=who>To be decided</span>"}</td><td class="n">${t?t.seed:""}</td><td>${BDIV[Math.floor(i/8)][1]}</td></tr>`).join("")}</tbody></table></div></section>`;
+}
+
+function depthView(){
+  const D={};WEIGHTS.forEach(w=>{const S=bySec(w);D[w]={};SECS.forEach(([c])=>D[w][c]=S[c].length)});
+  const tot=c=>WEIGHTS.reduce((a,w)=>a+D[w][c],0);
+  return `<p class="note">Ranked rows per section and weight. Orange = fewer ranked rows than spots (open spots). Yellow = within 2 of the spots (tight fence). Green = more than 2 past the spots (wrestlers shut out).</p>
+  <div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table class="heat" style="min-width:560px"><thead><tr><th>Weight</th>${SECS.map(([c])=>`<th class="n">${c}<br>${Q[c]}</th>`).join("")}<th class="n">Shut out</th></tr></thead><tbody>${WEIGHTS.map(w=>{let out=0;return `<tr><td class="nm"><a href="#w${w}" data-gw="${w}" style="color:var(--accent)">${w}</a></td>${SECS.map(([c])=>{const n=D[w][c],q=Q[c];out+=Math.max(0,n-q);return `<td class="c ${n<q?"short":n<=q+2?"tight":"deep"}">${n}</td>`}).join("")}<td class="c">${out}</td></tr>`}).join("")}</tbody><tfoot><tr><td class="nm">Total</td>${SECS.map(([c])=>`<td class="c">${tot(c)}</td>`).join("")}<td></td></tr></tfoot></table></div>`;
+}
+function cifRows(){
+  const out=[];
+  WEIGHTS.forEach(w=>DATA[w].forEach(g=>g.m.forEach(m=>{if(m.f||m.k||m.x)out.push({w,m,g})})));
+  return out;
+}
+function cifView(){
+  let L=cifRows().filter(x=>(ST.cifW==="ALL"||x.w===ST.cifW)&&(ST.cifSec==="ALL"||x.g.c===ST.cifSec)&&(ST.cifT==="ALL"||x.m.k===ST.cifT)&&(!ST.q||(x.m.n+" "+x.g.s).toLowerCase().includes(ST.q.toLowerCase())));
+  const total=L.length;
+  return `<div class="tools"><input type="search" id="q" placeholder="Search wrestler or school" value="${esc(ST.q)}" aria-label="Search">
+  <select id="cw" aria-label="Weight"><option value="ALL">All weights</option>${WEIGHTS.map(w=>`<option ${ST.cifW===w?"selected":""}>${w}</option>`).join("")}</select>
+  <select id="cs" aria-label="Section"><option value="ALL">All sections</option>${SECS.map(s=>`<option ${ST.cifSec===s[0]?"selected":""}>${s[0]}</option>`).join("")}</select>
+  <select id="ct" aria-label="Finish"><option value="ALL">All finishes</option><option value="G" ${ST.cifT==="G"?"selected":""}>State placers</option><option value="B" ${ST.cifT==="B"?"selected":""}>State qualifiers</option><option value="" ${ST.cifT===""?"selected":""}>Section only</option></select></div>
+  <p class="note">${total} wrestler${total===1?"":"s"} with a past-season post-season result or a 26-27 tournament placement. Green = state placer, blue = state qualifier.</p>
+  <div class="tw" style="background:var(--surface);border:1px solid var(--line);border-radius:8px"><table><thead><tr><th class="n">Wt</th><th class="n">State</th><th>Wrestler</th><th>School</th><th class="n">Sec</th><th class="n">Gr</th><th>Last season</th><th>26-27 season</th></tr></thead><tbody>${L.slice(0,400).map(({w,m,g})=>`<tr class="${m.k==="G"?"P":m.k==="B"?"Q":""}"><td class="n">${w}</td><td class="n hl">${rk(m)}</td><td class="nm hl">${wn(m)}<span class="who">${m.k==="G"?"State placer":m.k==="B"?"State qualifier":"Section only"}</span></td><td class="hl">${esc(g.s)}</td><td class="n hl">${g.c}</td><td class="n hl">${esc(m.g)}</td><td class="cif hl">${esc(m.f)}</td><td class="x27">${esc(m.x)}</td></tr>`).join("")}</tbody></table></div>${total>400?`<p class="note more">Showing the first 400. Narrow the filters to see the rest.</p>`:""}`;
+}
+function h2hView(){
+  if(!H2H)return `<div class="empty">Head 2 Head data did not load.</div>`;
+  const P=H2H.p,fmt=d=>{const [y,m,dd]=d.split("-");return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m-1]+" "+(+dd)};
+  const nm=id=>{const p=P[id],k=hkey(id);return k?`<a class="pl" href="#p-${k}" data-pl="${k}">${esc(p.n)}</a>`:esc(p.n)};
+  const sub=id=>`<span class="who">${!P[id].r?"Unranked"+(P[id].s?" &middot; "+esc(P[id].s):""):(P[id].b?"Backup ("+P[id].r+"*)":"#"+P[id].r)+" at "+P[id].w+" &middot; "+esc(P[id].s)}</span>`;
+  const q=ST.hq.toLowerCase();
+  const rows=H2H.m.filter(m=>(ST.hw==="ALL"||P[m.w].w===+ST.hw||P[m.l].w===+ST.hw)&&(!q||(P[m.w].n+" "+P[m.l].n+" "+P[m.w].s+" "+P[m.l].s+" "+m.e).toLowerCase().includes(q)));
+  const rec={};H2H.m.forEach(m=>{if(!P[m.w].r||!P[m.l].r)return;(rec[m.w]=rec[m.w]||[0,0])[0]++;(rec[m.l]=rec[m.l]||[0,0])[1]++});
+  const body=rows.map(m=>`<tr><td class="n">${fmt(m.d)}</td><td>${esc(m.e)}<span class="who">${esc(m.rd)} &middot; ${esc(m.wt)} lbs</span></td><td class="nm hl">${nm(m.w)}${sub(m.w)}</td><td class="n"><b>${esc(m.t)}</b>${m.s?" "+esc(m.s):""}</td><td class="nm">${nm(m.l)}${sub(m.l)}</td></tr>`).join("");
+  const lb=Object.entries(rec).filter(([id])=>ST.hw==="ALL"||P[id].w===+ST.hw).sort((a,b)=>b[1][0]-a[1][0]||a[1][1]-b[1][1]||P[a[0]].r-P[b[0]].r).slice(0,10).map(([id,r])=>`<tr><td class="nm">${nm(id)}${sub(id)}</td><td class="n">${r[0]}-${r[1]}</td></tr>`).join("");
+  return `<div class="tools"><div class="pills" role="group" aria-label="Ranked weight">${["ALL",...WEIGHTS].map(x=>`<button type="button" class="pill" data-hw="${x}" aria-pressed="${x===ST.hw}">${x==="ALL"?"All":x}</button>`).join("")}</div></div>
+  <div class="tools"><input type="search" id="hq" placeholder="Search wrestler, school or event" value="${esc(ST.hq)}" aria-label="Search head to head"></div>
+  <p class="note">Matches since Nov 1, 2026 involving ranked wrestlers (rank and weight shown are the postseason ranking, so a wrestler may compete a class up). ${rows.length} of ${H2H.m.length} matches shown.</p>
+  <section class="sec"><div class="sec-h"><h2>Match results</h2><span class="meta">Winner, then loser</span></div>${rows.length?`<div class="tw"><table><thead><tr><th class="n">Date</th><th>Event</th><th>Winner</th><th class="n">Result</th><th>Loser</th></tr></thead><tbody>${body}</tbody></table></div>`:`<div class="empty">No matches found.</div>`}</section>
+  <section class="sec"><div class="sec-h"><h2>Most wins vs ranked wrestlers</h2><span class="meta">Record in these matches</span></div><div class="tw"><table style="min-width:320px"><thead><tr><th>Wrestler</th><th class="n">W-L</th></tr></thead><tbody>${lb}</tbody></table></div></section>`;
+}
+
+let PX=null,PM=null;
+function pidx(){if(PX||!DATA)return PX;PX={};PM=new Map();for(const w of WEIGHTS)for(const g of DATA[w])for(const m of g.m){const b=w+"-"+slug(m.n.toLowerCase());let k=b,i=2;while(PX[k])k=b+"-"+(i++);PX[k]={w,g,m};PM.set(m,k)}return PX}
+function hkey(id){pidx();const p=H2H&&H2H.p[id];if(!p)return null;const k=p.w+"-"+slug(p.n.toLowerCase());return PX&&PX[k]?k:null}
+function profileView(){
+  pidx();const e=PX&&PX[ST.pl],back=`<div class="tools"><button type="button" class="btn" data-pback="1">&larr; Back</button></div>`;
+  if(!e)return back+`<div class="empty">Wrestler not found.</div>`;
+  const {w,g,m}=e,secName=(SECS.find(x=>x[0]===g.c)||[0,g.c])[1],S=bySec(w)[g.c],gi=S.indexOf(g)+1,q=qf(g.c,w),[stl,cls]=status(gi,q);
+  const L=s=>String(s||"").split("\n").map(x=>x.trim()).filter(Boolean);
+  const list=a=>a.length?`<ul class="pf-l">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p class="note">Nothing listed yet.</p>`;
+  const fin=m.k==="G"?"State placer":m.k==="B"?"State qualifier":"Section only";
+  const others=g.m.filter(x=>x!==m);
+  const fact=(l,v)=>`<div class="pf-f"><span>${l}</span><b>${v}</b></div>`;
+  const mates=[];for(const w2 of WEIGHTS)for(const g2 of DATA[w2])if(g2.t===g.t)g2.m.forEach(x=>{if(x!==m)mates.push([w2,x])});
+  let h2="";
+  if(H2H){const P=H2H.p,ids=Object.keys(P).filter(id=>P[id].n===m.n&&P[id].w===+w);
+    const ms=H2H.m.filter(x=>ids.includes(x.w)||ids.includes(x.l)).sort((a,b)=>b.d.localeCompare(a.d));
+    if(ms.length){const mo=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],fd=d=>{const [,mm,dd]=d.split("-");return mo[+mm-1]+" "+(+dd)};let W=0,Lo=0;
+      const rows=ms.map(x=>{const win=ids.includes(x.w);win?W++:Lo++;const oid=win?x.l:x.w,op=P[oid],k=hkey(oid);return `<tr><td class="n">${fd(x.d)}</td><td>${esc(x.e)}<span class="who">${esc(x.rd)} &middot; ${esc(x.wt)} lbs</span></td><td class="n"><b>${win?"W":"L"}</b></td><td class="nm">${k?`<a class="pl" href="#p-${k}" data-pl="${k}">${esc(op.n)}</a>`:esc(op.n)}<span class="who">${!op.r?"Unranked"+(op.s?" &middot; "+esc(op.s):""):(op.b?"Backup ("+op.r+"*)":"#"+op.r)+" at "+op.w+" &middot; "+esc(op.s)}</span></td><td class="n">${esc(x.t)}${x.s?" "+esc(x.s):""}</td></tr>`}).join("");
+      h2=`<section class="sec"><div class="sec-h"><h2>Head to head</h2><span class="meta">${W}-${Lo} since Nov 1, 2026</span></div><div class="tw"><table style="min-width:0"><thead><tr><th class="n">Date</th><th>Event</th><th class="n">Result</th><th>Opponent</th><th class="n">Score</th></tr></thead><tbody>${rows}</tbody></table></div></section>`}}
+  return back+`<section class="sec"><div class="pf-h">${badge(g.t,g.s,true)}<div><h2 class="pf-n">${esc(m.n)}${m.b?`<sup class="bu" title="Backup">BU</sup>`:""}</h2><div class="pf-s"><a class="tl" href="#team-${slug(g.t)}" data-team="${esc(g.t)}">${esc(g.s)}</a> &middot; ${w} lbs &middot; ${esc(m.g)} &middot; ${esc(secName)}</div></div></div>
+  <div class="pf-g">${fact("State rank",m.b?`<span class="bu">${m.r}*</span> (backup)`:m.r)}${fact("Section rank",gi)}${fact("Status",`<span class="st ${m.b?"out":cls}">${m.b?"Backup":stl}</span>`)}${fact("Former finish",fin)}${m.cm?fact("College commit",esc(m.cm)):""}${fact("Grade",esc(m.g))}${fact("Weight",w)}</div>
+  ${others.length?`<p class="note" style="padding:0 12px">Shares a spot with: ${others.map(x=>wn(x)).join(", ")}</p>`:""}</section>
+  <section class="sec"><div class="sec-h"><h2>26-27 season</h2></div><div class="pf-b">${list(L(m.x))}</div></section>
+  <section class="sec"><div class="sec-h"><h2>CIF data (last season)</h2></div><div class="pf-b">${list(L(m.f))}</div></section>
+  ${m.o&&m.o.length?`<section class="sec"><div class="sec-h"><h2>Preseason tournaments</h2></div><div class="pf-b">${list(m.o.map(([l,v])=>l+": "+v))}</div></section>`:""}
+  ${h2}
+  ${mates.length?`<section class="sec"><div class="sec-h"><h2>More from ${esc(g.s)}</h2><span class="meta">${mates.length} ranked</span></div><div class="tw"><table style="min-width:0"><thead><tr><th class="n">Wt</th><th class="n">State</th><th>Wrestler</th><th class="n">Gr</th></tr></thead><tbody>${mates.sort((a,b)=>a[0]-b[0]).map(([w2,x])=>`<tr><td class="n">${w2}</td><td class="n">${rk(x)}</td><td class="nm">${wn(x)}</td><td class="n">${esc(x.g)}</td></tr>`).join("")}</tbody></table></div></section>`:""}`;
+}
+function render(){
+  if(!DATA)return;
+  const keepId=document.activeElement&&(document.activeElement.id==="q"||document.activeElement.id==="hq")?document.activeElement.id:null,keepQ=!!keepId;
+  $("#main").innerHTML=ST.pl?profileView():ST.view==="weights"?weightsView():ST.view==="teams"?(ST.team?teamView(ST.team):teamsView()):ST.view==="depth"?depthView():ST.view==="h2h"?h2hView():cifView();
+  if(keepQ){const el=$("#"+keepId);if(el){el.focus();el.setSelectionRange(el.value.length,el.value.length)}}
+}
+function closeMo(){const m=$("#mo");m.hidden=true;$("#mf").src="about:blank"}
+document.addEventListener("click",e=>{
+  
+  if(e.target.id==="mc"||e.target.id==="mo"){closeMo();return}
+  const t=e.target.closest("button,a[data-gw],a[data-team],a[data-pl],th.s");if(!t)return;
+  if(t.dataset.bw){if(BR[t.dataset.bw]===t.dataset.bk)delete BR[t.dataset.bw];else BR[t.dataset.bw]=t.dataset.bk;brSave();render()}
+  else if(t.dataset.brfill){brFill();render()}
+  else if(t.dataset.brclear){BR={};brSave();render()}
+  else if(t.dataset.pl){e.preventDefault();ST.prev=ST.pl?ST.prev:{h:location.hash,y:scrollY};ST.pl=t.dataset.pl;history.replaceState(null,"","#p-"+ST.pl);scrollTo(0,0);render()}
+  else if(t.dataset.pback){const pv=ST.prev||{h:"",y:0};ST.pl=null;ST.prev=null;history.replaceState(null,"",pv.h||"#");route();nav();render();scrollTo(0,pv.y)}
+  else if(t.dataset.v){if(t.dataset.v==="teams")ST.tv="state";go(t.dataset.v)}
+  else if(t.dataset.w){ST.w=t.dataset.w;history.replaceState(null,"","#w"+ST.w);render()}
+  else if(t.dataset.team){e.preventDefault();ST.pl=null;ST.team=t.dataset.team;ST.q="";history.replaceState(null,"","#team-"+slug(ST.team));scrollTo(0,0);render()}
+  else if(t.dataset.back){ST.team=null;history.replaceState(null,"","#teams");render()}
+  else if(t.dataset.gw){e.preventDefault();go("weights",t.dataset.gw)}
+  else if(t.dataset.hw){ST.hw=t.dataset.hw;render()}
+  else if(t.dataset.ddv){ST.ddv=t.dataset.ddv;ST.da="";ST.db="";render()}
+  else if(t.dataset.dsec){ST.dsec=t.dataset.dsec;ST.dv="ALL";render()}
+  else if(t.dataset.dv){ST.dv=t.dataset.dv;render()}
+  else if(t.dataset.mode){ST.mode=t.dataset.mode;render()}
+  else if(t.dataset.sec){ST.sec=t.dataset.sec;render()}
+  else if(t.dataset.tsec){ST.teamSec=t.dataset.tsec;render()}
+  else if(t.dataset.tv){ST.tv=t.dataset.tv;history.replaceState(null,"","#"+(ST.tv==="bracket"?"bracket":"teams"));render()}
+  else if(t.dataset.ssec){ST.ssec=t.dataset.ssec;render()}
+  else if(t.dataset.dswap){const a=ST.da;ST.da=ST.db;ST.db=a;render()}
+  else if(t.dataset.sort){if(ST.teamSort===t.dataset.sort)ST.teamDir*=-1;else{ST.teamSort=t.dataset.sort;ST.teamDir=t.dataset.sort==="name"?1:-1}render()}
+  else if(t.id==="theme"){const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dark?"light":"dark"}
+});
+document.addEventListener("input",e=>{
+  const t=e.target;
+  if(t.id==="q"){ST.q=t.value;render()}
+  else if(t.id==="hq"){ST.hq=t.value;render()}
+  else if(t.dataset.q!==undefined){const v=parseInt(t.value,10);if(Number.isFinite(v)&&v>=0){Q[t.dataset.q]=v;lsSet("q_"+t.dataset.q,v);const id=t.id;render();const el=document.getElementById(id);if(el){el.focus()}}}
+});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.id==="off"){ST.off=t.checked;render()}
+  else if(t.id==="bm"||t.id==="bt"){const v=parseInt(t.value,10);if(Number.isFinite(v)&&v>0){ST[t.id]=v;render()}}
+  else if(t.id==="da"){ST.da=t.value;render()} else if(t.id==="db"){ST.db=t.value;render()} else if(t.id==="cw"){ST.cifW=t.value;render()} else if(t.id==="cs"){ST.cifSec=t.value;render()} else if(t.id==="ct"){ST.cifT=t.value;render()}
+});
+document.addEventListener("toggle",e=>{if(e.target.id==="qd")ST.qopen=e.target.open},true);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#mo").hidden)closeMo()});
+window.addEventListener("hashchange",()=>{route();nav();render()});
+
+(function(){
+  const EM="calimatboard@gmail.com",box=document.getElementById("sm"),E=t=>String(t==null?"":t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  function open_(){
+    box.innerHTML=`<form class="sf" id="sfm" autocomplete="off"><h3>Submit a result</h3><p>Send a dual or match result to the Cali Mat Board. It goes by email to ${EM} and is reviewed before anything is added.</p>
+    <label>Type</label><select id="sf-t"><option value="Match result">Match result</option><option value="Dual meet score">Dual meet score</option></select>
+    <div class="row"><div><label>Date</label><input id="sf-d" type="date"></div><div><label id="sf-wl">Weight</label><input id="sf-w" placeholder="e.g. 138"></div></div>
+    <label>Event / tournament</label><input id="sf-e" placeholder="e.g. Clovis West Shootout">
+    <label id="sf-al">Winner (name and school)</label><input id="sf-a" placeholder="e.g. First Last, School">
+    <label id="sf-bl">Loser (name and school)</label><input id="sf-b" placeholder="e.g. First Last, School">
+    <label id="sf-sl">Result</label><input id="sf-s" placeholder="e.g. Fall 2:15, Dec 7-4, TF 17-2">
+    <label>Source or link (optional)</label><input id="sf-l" placeholder="Bracket or results link">
+    <label>Your name or contact (optional)</label><input id="sf-n">
+    <div class="acts"><a class="btn" id="sf-em" href="mailto:${EM}">Open email to send</a><button type="button" class="btn" id="sf-c">Copy message</button><button type="button" class="btn" id="sf-x">Close</button></div>
+    <label>Message preview</label><textarea id="sf-p" rows="6" readonly></textarea><div class="ok" id="sf-ok" hidden></div></form>`;
+    box.hidden=false;
+    const g=id=>document.getElementById(id);
+    function upd(){
+      const dual=g("sf-t").value==="Dual meet score";
+      g("sf-wl").textContent=dual?"Division / weight (optional)":"Weight";
+      g("sf-al").textContent=dual?"Team A":"Winner (name and school)";g("sf-bl").textContent=dual?"Team B":"Loser (name and school)";
+      g("sf-sl").textContent=dual?"Final score (e.g. 42-30)":"Result";g("sf-s").placeholder=dual?"e.g. 42-30":"e.g. Fall 2:15, Dec 7-4, TF 17-2";
+      const L=[ "Cali Mat Board submission",g("sf-t").value,
+        g("sf-d").value&&"Date: "+g("sf-d").value, g("sf-e").value&&"Event: "+g("sf-e").value,
+        g("sf-w").value&&(dual?"Division: ":"Weight: ")+g("sf-w").value,
+        dual?"Team A: "+g("sf-a").value:"Winner: "+g("sf-a").value, dual?"Team B: "+g("sf-b").value:"Loser: "+g("sf-b").value,
+        (dual?"Score: ":"Result: ")+g("sf-s").value, g("sf-l").value&&"Link: "+g("sf-l").value, g("sf-n").value&&"From: "+g("sf-n").value].filter(Boolean);
+      const t=L.join("\n"),su=["Result submission",g("sf-w").value,g("sf-e").value].filter(Boolean).join(" - ");g("sf-p").value=t;g("sf-em").href="mailto:"+EM+"?subject="+encodeURIComponent(su)+"&body="+encodeURIComponent(t.replace(/\n/g,"\r\n"));return t;
+    }
+    function copy(){
+      const t=upd();let ok=false;
+      try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t);ok=true}}catch(e){}
+      if(!ok){try{const p=g("sf-p");p.removeAttribute("readonly");p.focus();p.select();ok=document.execCommand("copy");p.setAttribute("readonly","")}catch(e){}}
+      const o=g("sf-ok");o.hidden=false;o.textContent=ok?"Message copied. Paste it into an email to "+EM+" and send.":"Select the message below and copy it, then paste it into an email to "+EM+".";
+    }
+    box.querySelectorAll("input,select").forEach(el=>el.addEventListener("input",upd));
+    g("sf-c").onclick=copy;g("sf-em").addEventListener("click",()=>{upd();const o=g("sf-ok");o.hidden=false;o.textContent="Your email app should open with the message filled in. Press Send there. If nothing opens, use Copy message and email "+EM+"."});g("sf-x").onclick=()=>{box.hidden=true;box.innerHTML=""};
+    box.onclick=e=>{if(e.target===box){box.hidden=true;box.innerHTML=""}};
+    upd();
+  }
+  document.getElementById("sbtn").addEventListener("click",open_);
+})();
+try{if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
+Promise.all([fetch("data.json").then(r=>r.json()),fetch("t26.json").then(r=>r.json()).catch(()=>({})),fetch("logos.json").then(r=>r.json()).catch(()=>({})),fetch("h2h.json").then(r=>r.json()).catch(()=>null),fetch("state.json").then(r=>r.json()).catch(()=>null),fetch("duals.json").then(r=>r.json()).catch(()=>null)]).then(([d,t,lg,hh,sp,du])=>{DATA=d;H2H=hh;SP=sp;DU=du;T26=t||{};LG=lg||{};route();nav();render()}).catch(()=>{$("#main").innerHTML='<div class="err">The rankings data did not load. Reload the page to try again.</div>'});
+route();nav();
+</script>
+</body>
+</html>
