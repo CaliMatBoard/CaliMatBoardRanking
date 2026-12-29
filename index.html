@@ -356,7 +356,7 @@ function dDual(A,B){
   let win=0,tie=0,ea=0,eb=0;for(const k in dist){const [a,b]=k.split(",").map(Number);ea+=a*dist[k];eb+=b*dist[k];if(a>b)win+=dist[k];else if(a===b)tie+=dist[k]}
   return {win:win+tie/2,ea,eb,rows};
 }
-function dGames(k){k=String(k).toLowerCase();return ((DU&&DU.results)||[]).filter(r=>String(r.a).toLowerCase()===k||String(r.b).toLowerCase()===k).sort((x,y)=>(y.d||"").localeCompare(x.d||""))}
+function dGames(k){k=String(k).toLowerCase();k={"de la sal":"de la salle","justin sien":"justin-siena"}[k]||k;return ((DU&&DU.results)||[]).filter(r=>String(r.a).toLowerCase()===k||String(r.b).toLowerCase()===k).sort((x,y)=>(y.d||"").localeCompare(x.d||""))}
 function dRec(k){const g=dGames(k);if(!g.length)return "-";let w=0,l=0,t=0;g.forEach(r=>{const me=String(r.a).toLowerCase()===String(k).toLowerCase(),a=me?r.sa:r.sb,b=me?r.sb:r.sa;if(a>b)w++;else if(a<b)l++;else t++});return w+"-"+l+(t?"-"+t:"")}
 function dName(k){const T=DU&&DU.teams.find(t=>t.k===k);return T?T.n:k}
 function dualsView(){
